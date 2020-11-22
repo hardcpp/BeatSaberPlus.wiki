@@ -2,7 +2,7 @@
 # **1 - Interface**
 
 # **2 - Options générales**
-![](/FR/ChatRequest/settings_main.png)
+![](FR/ChatRequest/settings_main.png)
 
 ## **User max request**
 todo…
@@ -29,7 +29,7 @@ todo…
 todo…
 
 # **3 - Options Filtres**
-![](/FR/ChatRequest/settings_filters.png)
+![](FR/ChatRequest/settings_filters.png)
 
 ## **NJS min**
 todo…
