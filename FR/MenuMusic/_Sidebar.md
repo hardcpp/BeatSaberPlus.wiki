@@ -1,0 +1,6 @@
+1. [Interface](#1---interface)
+2. [Options générales](#2---options-générales)
+    * [Show player interface](#show-player-interface)
+    * [Play songs from beginning](#play-songs-from-beginning)
+    * [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder)
+    * [Playback volume](#playback-volume)
