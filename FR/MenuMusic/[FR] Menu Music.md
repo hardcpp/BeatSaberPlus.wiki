@@ -1,4 +1,4 @@
-Ce module vous permet de remplacer le bruit ambiant du menu par de la musique depuis vos custom songs ou depuis un dossier.
+Ce module vous permet de remplacer le bruit ambiant du menu par de la musique depuis vos custom songs ou depuis un dossier **CustomMenuSongs**.
 
 Cette fonctionnalité vient avec une mini-interface de lecture (Capture d'écran ci-dessous) optionnel vous permettant de contrôler la musique.
 
