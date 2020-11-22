@@ -29,4 +29,4 @@ Cette option vous permet de jouer uniquement les musiques dans le dossier **Cust
 Les formats de musiques supportées sont : **EGG** et **OGG**
 
 ## **Playback volume**
-Volume de lecture de la musique entre 0 % et 100 %.
+Volume de lecture de la musique entre 0 % et 100 % avec un pas de 5 %.
