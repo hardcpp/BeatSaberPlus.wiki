@@ -6,7 +6,8 @@ Cette fonctionnalité vient avec une mini-interface de lecture (Capture d'écran
 ![](FR/MenuMusic/interface.png)
 
 Le nom de la musique actuellement lu suit le format suivant : "Nom du mappeur - Nom de la map".
-Si vous avez activé l'option [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder) le nom du fichier (l'extension du fichier est omis) sera affiché à la place.
+
+Si vous avez activé l'option [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder), le nom du fichier (l'extension du fichier est omis) sera affiché à la place.
 
 Les boutons aux extrémités vous permettent de faire précédent / suivant dans les musiques, celui du milieu permet de jouer une musique aléatoire depuis la liste.
 
@@ -27,6 +28,8 @@ Les musiques seront jouées à partir du début au-lieu d'un temps aléatoire.
 Cette option vous permet de jouer uniquement les musiques dans le dossier **CustomMenuSongs** à la racine de l'installation de BeatSaber
 
 Les formats de musiques supportées sont : **EGG** et **OGG**
+
+Si aucune musique n'est présente dans **CustomMenuSongs**, les musiques des customs songs seront chargés par défaut.
 
 ## **Playback volume**
 Volume de lecture de la musique entre 0 % et 100 % avec un pas de 5 %.
