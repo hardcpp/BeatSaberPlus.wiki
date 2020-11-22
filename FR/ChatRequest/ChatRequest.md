@@ -2,7 +2,7 @@
 # **1 - Interface**
 
 # **2 - Options générales**
-![](https://puu.sh/GPUp1/375eafdb88.png)
+![](/FR/ChatRequest/settings_main.png)
 
 ## **User max request**
 todo…
@@ -29,7 +29,7 @@ todo…
 todo…
 
 # **3 - Options Filtres**
-![](https://puu.sh/GPUnq/a26d476588.png)
+![](/FR/ChatRequest/settings_filters.png)
 
 ## **NJS min**
 todo…

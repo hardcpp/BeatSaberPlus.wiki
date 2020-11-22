@@ -1,0 +1,5 @@
+1. [Interface](#1---interface)
+2. [General settings](#2---general-settings)
+3. [Filter settings](#3---filter-settings)
+4. [Chat commands](#4---chat-commands)
+5. [Database file](#5---database-file)
