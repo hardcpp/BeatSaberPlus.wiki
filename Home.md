@@ -14,3 +14,6 @@ Welcome to the BeatSaberPlus wiki!
 > [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Request#6---obs-integration)
 > [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Request#6---int%C3%A9gration-obs)
 
+## **Song Chart Visualizer**
+[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Chart-Visualizer)
+[Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Song-Chart-Visualizer)
