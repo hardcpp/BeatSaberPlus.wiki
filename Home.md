@@ -2,6 +2,10 @@ Welcome to the BeatSaberPlus wiki!
 
 # **1 - Modules**
 
+## **Chat**
+[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat)
+[Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat)
+
 ## **Chat Request**
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Request)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Request)
