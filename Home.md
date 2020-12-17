@@ -6,6 +6,10 @@ Welcome to the BeatSaberPlus wiki!
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat)
 
+## **Chat Emote Rain**
+[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Emote-Rain)
+[Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Emote-Rain)
+
 ## **Chat Request**
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Request)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Request)
