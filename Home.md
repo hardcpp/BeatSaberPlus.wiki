@@ -22,6 +22,10 @@ Welcome to the BeatSaberPlus wiki!
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Game-Tweaker)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Game-Tweaker)
 
+## **Menu Music**
+[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Menu-Music)
+[Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Menu-Music)
+
 ## **Song Chart Visualizer**
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Chart-Visualizer)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Song-Chart-Visualizer)
