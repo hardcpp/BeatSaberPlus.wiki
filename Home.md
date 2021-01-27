@@ -7,6 +7,7 @@
 Current version : 2.0.20
 
 IMPORTANT All modules are disabled by default, you can enable then in BeatSaberPlus -> Settings
+
 IMPORTANT When you enable Chat module, it will open a page in your browser for configuring it.
 
 ## **1 - Features**
