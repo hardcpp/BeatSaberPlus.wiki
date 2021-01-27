@@ -25,6 +25,8 @@ The Chat Request module enables viewers to request maps to the streamer directly
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Game-Tweaker)
 
 ## **Menu Music**
+This module enables you to replace ambient noise with music from your custom songs or a CustomMenuSongs folder.
+
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Menu-Music)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Menu-Music)
 
