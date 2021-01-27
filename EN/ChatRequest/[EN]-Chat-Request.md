@@ -1,7 +1,7 @@
 The Chat Request module enables viewers to request maps to the streamer directly in their Twitch chat. When a request is carried out, it is added to the request queue. The streamer only has to open the waiting queue and click on the song to download it and play the map.
 
 # **1 - Interface**
-![](EN/ChatRequest/interface.png)
+![](EN/ChatRequest/interface.jpg)
 
 # **2 - General settings**
 ![](EN/ChatRequest/settings_main.png)
