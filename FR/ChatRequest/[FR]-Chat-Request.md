@@ -1,6 +1,7 @@
 Le module Chat Request permet aux spectateurs de request des maps au streamer directement dans son chat Twitch. Quand une request est effectuée, elle est ajoutée à la file d’attente. Le streamer n’a donc plus qu’à ouvrir la file d’attente et cliquer directement sur la request pour télécharger et jouer la map.
 
 # **1 - Interface**
+![](FR/ChatRequest/interface.png)
 
 # **2 - Options générales**
 ![](FR/ChatRequest/settings_main.png)

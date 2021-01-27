@@ -14,15 +14,30 @@ The left and right buttons allow you to go back to the previous/next song, and t
 The small gear button on the top right corner enables you to access the module's settings at any time.
 
 # **2 - General options**
-![](EN/MenuMusic/settings_main.png)
+![](EN/MenuMusic/settings.png)
 
 If the [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder) option is enabled, the **Reload songs** button on the bottom of the Settings screen allows you to refresh the list of the audio files in **CustomMenuSongs**.
 
 ## **Show player interface**
 Displays control interface, as on the screenshot in [1 - Interface](#1---interface)
 
+## **Show current play time**
+Show current and end time of the music on the player.
+
+## **Player background opacity**
+Change player background opacity.
+
+## **Player background color**
+Change player background color.
+
 ## **Play songs from beginning**
 Songs will be played from the beginning, instead of a random timestamp.
+
+## **Start a new music on scene change**
+Start a new music everytime you go back on menu.
+
+## **Loop current song**
+Loop current song.
 
 ## **Only play music in CustomMenuSongs folder**
 This option allows you to play only songs from the **CustomMenuSongs** folder, located at the root of your game folder.

@@ -14,7 +14,7 @@ Les divers boutons vous permettent de jouer la musique précédente/suivante, ce
 Le petit engrenage en haut à droite vous permet d'accéder aux paramètres du module à tout moment.
 
 # **2 - Options générales**
-![](FR/MenuMusic/settings_main.png)
+![](FR/MenuMusic/settings.png)
 
 Le bouton **Reload songs** en bas des paramètres vous permet de rafraîchir la liste des fichiers audio dans **CustomMenuSongs** si vous avez activé l'option [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder).
 
@@ -25,8 +25,10 @@ Affiche l'interface de contrôle de la musique, comme sur la capture d'écran da
 Affiche le temps actuel et le temps totale de la musique.
 
 ## **Player background opacity**
+Change l'opacité du fonds du lecteur.
 
 ## **Player background color**
+Change la couleur de fonds du lecteur.
 
 ## **Play songs from beginning**
 Les musiques seront jouées à partir du début au-lieu d'un temps aléatoire.
