@@ -3,7 +3,7 @@ This module enables you to replace ambient noise with music from your custom son
 This feature comes with a small optional interface (See screenshot below) that enables you to control the music.
 
 # **1 - Interface**
-![](EN/MenuMusic/interface.png)
+![](FR/MenuMusic/player.png)
 
 The current music's name is formatted as follows: "Mapper name - Map name".
 

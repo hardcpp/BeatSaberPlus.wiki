@@ -3,7 +3,7 @@ Ce module vous permet de remplacer le bruit ambiant du menu par de la musique de
 Cette fonctionnalité vient avec une mini-interface de lecture (Capture d'écran ci-dessous) optionnelle vous permettant de contrôler la musique.
 
 # **1 - Interface**
-![](FR/MenuMusic/interface.png)
+![](FR/MenuMusic/player.png)
 
 Le nom de la musique actuellement lue suit le format suivant : "Nom du mappeur - Nom de la map".
 
@@ -16,13 +16,26 @@ Le petit engrenage en haut à droite vous permet d'accéder aux paramètres du m
 # **2 - Options générales**
 ![](FR/MenuMusic/settings_main.png)
 
-Le bouton **Reload songs** en bas des paramètres vous permet de rafraîchir la liste des fichiers audio dans **CustomMenuSongs** si vous avez activé l'option [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder)
+Le bouton **Reload songs** en bas des paramètres vous permet de rafraîchir la liste des fichiers audio dans **CustomMenuSongs** si vous avez activé l'option [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder).
 
 ## **Show player interface**
-Affiche l'interface de contrôle de la musique, comme sur la capture d'écran dans [1 - Interface](#1---interface)
+Affiche l'interface de contrôle de la musique, comme sur la capture d'écran dans [1 - Interface](#1---interface).
+
+## **Show current play time**
+Affiche le temps actuel et le temps totale de la musique.
+
+## **Player background opacity**
+
+## **Player background color**
 
 ## **Play songs from beginning**
 Les musiques seront jouées à partir du début au-lieu d'un temps aléatoire.
+
+## **Start a new music on scene change**
+Lance une nouvelle musique à chaque fois que l'on revient au menu.
+
+## **Loop current song**
+Joue la musique en boucle au lieu de passer la prochaine quand elle est finis.
 
 ## **Only play music in CustomMenuSongs folder**
 Cette option vous permet de jouer uniquement les musiques dans le dossier **CustomMenuSongs** à la racine de l'installation du jeu.
