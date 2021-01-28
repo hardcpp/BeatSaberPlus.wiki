@@ -1,4 +1,4 @@
-This module enables you to replace ambient noise with music from your custom songs or a **CustomMenuSongs** folder.
+This module enables you to replace ambient noise with music from your custom songs or **CustomMenuSongs** folder.
 
 This feature comes with a small optional interface (See screenshot below) that enables you to control the music.
 
@@ -34,7 +34,7 @@ Change player background color.
 Songs will be played from the beginning, instead of a random timestamp.
 
 ## **Start a new music on scene change**
-Start a new music everytime you go back on menu.
+Start a new music every time you go back to the menu.
 
 ## **Loop current song**
 Loop current song.

@@ -1,4 +1,4 @@
-The Chat Request module enables viewers to request maps to the streamer directly in their Twitch chat. When a request is carried out, it is added to the request queue. The streamer only has to open the waiting queue and click on the song to download it and play the map.
+The Chat Request module enables viewers to request maps to the streamer in their Twitch chat. When a request is carried out, it is added to the request queue. The streamer only has to open the waiting queue and click on the song to download it and play the map.
 
 # **1 - Interface**
 ![](EN/ChatRequest/interface.jpg)
@@ -41,7 +41,7 @@ Searches in every game mode and every difficulty to figure out if at least one h
 The **maximum** NJS (Note Jump Speed) that a map must have to be added to the queue.
 Searches in every game mode and every difficulty to figure out if at least one has a lower NJS than the maximum required.
 
-⚠️ In case NJS and NJS max are activated simultaneously, the map must meet both requirements.
+⚠️ In case NJS min and NJS max are activated simultaneously, the map must meet both requirements.
 
 ## **NPS min**
 The **minimum** NPS (Note Per Second) that a map must have to be added to the queue.
@@ -51,7 +51,7 @@ Searches in every game mode and every difficulty to figure out if at least one h
 The **maximum** NPS (Note Per Second) that a map must have to be added to the queue.
 Searches in every game mode and every difficulty to figure out if at least one has a lower NPS than the maximum required.
 
-⚠️ In case NPS and NPS max are activated simultaneously, the map must meet both requirements.
+⚠️ In case NPS min and NPS max are activated simultaneously, the map must meet both requirements.
 
 ## **Duration max**
 Only maps that **don’t exceed** this duration can be added to the queue.
@@ -79,10 +79,10 @@ Displays a quick tutorial on “How to request a map?”.
 Cancels the last request.
 
 ## !queue
-Displays non-played requests list with total duration.
+Displays unplayed request list with total duration.
 
 ## !queuestatus
-Indicates if the queue is opened or closed (thus, if viewers can request or not), reamainig song count, and queue total duration.
+Indicates if the queue is opened or closed (thus, if viewers can request or not), reamaining song count, and queue total duration.
 
 ## !link
 Displays the current map’s name and mapper’s name.
