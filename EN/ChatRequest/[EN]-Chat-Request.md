@@ -112,3 +112,45 @@ The bot also looks for the map on BeatSaver. If the map is available, a link to 
 # **5 - Database file**
 
 # **6 - OBS integration**
+1. In OBS, add a Text (GDI+) source.
+2. In the properties of that new source, enable "Read from file" and select the file at this location:
+`<Your-BeatSaber-Installation-Path>/Beat Saber/UserData/BeatSaberPlus_ChatRequest_SimpleQueue.txt`
+3. Edit the visual properties to get a look you like.
+
+**Configuring the content of the text file**
+
+Find the BeatSaberPlus.ini file in your UserData folder in your BeatSaber installation.
+`<Your-BeatSaber-Installation-Path>/Beat Saber/UserData/BeatSaberPlus.ini`
+
+In that file, there are two lines you can edit:
+
+
+Property | Description | Example
+------------ | ------------- | -------------
+SimpleQueueFileCount | Number of songs to show in the queue | 10
+SimpleQueueFileFormat | Formatting of the queue |  %i - [%k] %n
+
+In the format, you can specify variables.
+
+| Variables | Description | Example |
+|---|---|---|
+| %i | Index of the request | 1 |
+| %n | Name of the map request | Say Fanfare!! |
+| %m | Name of the mapper of the map | omotea |
+| %r | Name of the requester | Dbqt |
+| %k | BSR key of the map | 976b |
+
+For example, you can set the format like this:
+
+```ini
+SimpleQueueFileCount = 3
+SimpleQueueFileFormat = %i - [%k] %n | %m requested by %r
+```
+
+and the text file will look like this:
+
+```
+1 - [976b] Say Fanfare!! | omotea requested by Dbqt
+2 - [25f] DM DOKURO – Reality Check Through The Skull | Rickput requested by ThisPersonShouldBeBanned
+3 - [129bf] Mope Mope | waika requested by TrollChatViewer
+```
