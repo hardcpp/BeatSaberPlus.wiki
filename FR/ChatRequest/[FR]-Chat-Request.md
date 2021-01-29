@@ -113,4 +113,55 @@ Action réservée aux modérateurs, ferme la queue (et empêche donc de faire de
 todo...
 
 # **6 - Intégration OBS**
-todo...
+Avec le logiciel de diffusion (OBS, StreamLabs OBS, etc), il est possible d'ajouter une source textuelle pour afficher la queue. 
+
+**Installation**
+
+Ce guide utilise OBS, mais avec un logiciel similaire, les étapes devraient être semblables.
+
+***Dans OBS***
+1. Dans OBS, ajouter une source Text (GDI)+
+2. Dans les propriétés de cette source, activer "Read from file" et sélectionner ce fichier ci-dessous:
+```
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus_ChatRequest_SimpleQueue.txt
+```
+3. Changer les les paramètres d'apparence à vos goûts
+
+**Configurer le contenu du fichier text**
+
+Trouver le fichier BeatSaberPlus.ini dans le dossier UserData dans votre installation de Beat Saber:
+```
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus.ini
+```
+
+Dans ce fichier, il y a deux lignes à modifier:
+
+
+Propriété | Description | Exemple
+------------ | ------------- | -------------
+SimpleQueueFileCount | Nombre de chansons à montrer dans la queue | 10
+SimpleQueueFileFormat | Formattage de la queue |  %i - [%k] %n
+
+Dans la variable de formattage, plusieurs variables sont utilisables:
+
+Variables | Description | Exemple
+------------ | ------------- | -------------
+%i | Index de la requête | 1
+%n | Nom de la chanson de la requête | Say Fanfare!!
+%m | Nom du mapper de la chanson | omotea
+%r | Nom de la personne qui a fait la requête | Dbqt
+%k | Clé BSR de la requête | 976b
+
+Par exemple, il est possible paramètrer ainsi:
+```ini
+SimpleQueueFileCount = 3
+SimpleQueueFileFormat = %i - [%k] %n | %m demandé par %r
+```
+
+et le fichier texte ressemblera à ceci:
+
+```
+1 - [976b] Say Fanfare!! | omotea demandé par Dbqt
+2 - [25f] DM DOKURO – Reality Check Through The Skull | Rickput demandé par ThisPersonShouldBeBanned
+3 - [129bf] Mope Mope | waika demandé par TrollChatViewer
+```

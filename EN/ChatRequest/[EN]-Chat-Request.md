@@ -114,13 +114,17 @@ The bot also looks for the map on BeatSaver. If the map is available, a link to 
 # **6 - OBS integration**
 1. In OBS, add a Text (GDI+) source.
 2. In the properties of that new source, enable "Read from file" and select the file at this location:
-`<Your-BeatSaber-Installation-Path>/Beat Saber/UserData/BeatSaberPlus_ChatRequest_SimpleQueue.txt`
+```
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus_ChatRequest_SimpleQueue.txt
+```
 3. Edit the visual properties to get a look you like.
 
 **Configuring the content of the text file**
 
 Find the BeatSaberPlus.ini file in your UserData folder in your BeatSaber installation.
-`<Your-BeatSaber-Installation-Path>/Beat Saber/UserData/BeatSaberPlus.ini`
+```
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus.ini
+```
 
 In that file, there are two lines you can edit:
 
