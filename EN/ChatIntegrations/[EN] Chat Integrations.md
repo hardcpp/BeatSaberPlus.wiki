@@ -49,7 +49,7 @@ It's now time to test it, now say **"My first command"** on your mic, if everyth
 
 Now that the command is created, go to BeatSaber, BeatSaberPlus, ChatIntegration. On the right panel click on the **"New"** button and create an **"VoiceAttackCommand"**
 
-In the middle of the screen you will see the details about the event you just did create and a **"Rebind"** button, click on it and say to your mic **"My first command"**. If everything worked BS+ should catch it and show you it did get bind to the event! You can now configure your event and add conditions & actions.
+In the middle of the screen you will see the details about the event you just created and a **"Rebind"** button, click on it and say to your mic **"My first command"**. If everything worked BS+ should catch it and show you it did get bind to the event! You can now configure your event and add conditions & actions.
 
 ![](EN/ChatIntegrations/va_bs_a.png)
 ![](EN/ChatIntegrations/va_bs_b.png)
