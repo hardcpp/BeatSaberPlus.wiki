@@ -20,7 +20,7 @@ When it's installed, it's recommended to start following the instructions / tuto
 
 ## Installing the plugin
 
-First, close VoiceAttack. Grab the latest version of the plugin here **[BeatSaberPlus_VoiceAttackM.dll](http://plugin.beatsaberplus.com/BeatSaberPlus_VoiceAttackM.dll)**, when you have the DLL go to VoiceAttack installation folder, you should see an "**App**" folder, go inside this folder and create a folder called "**BeatSaberPlus**", go into the folder you created and put the **DLL** you have downloaded into this folder.
+First, close VoiceAttack. Grab the latest version of the plugin here **[BeatSaberPlus_VoiceAttackM.dll](https://plugin.beatsaberplus.com/BeatSaberPlus_VoiceAttackM.dll)**, when you have the DLL go to VoiceAttack installation folder, you should see an "**App**" folder, go inside this folder and create a folder called "**BeatSaberPlus**", go into the folder you created and put the **DLL** you have downloaded into this folder.
 
 It should look like this:
 ![](EN/ChatIntegrations/va_plugin_folder.png)
