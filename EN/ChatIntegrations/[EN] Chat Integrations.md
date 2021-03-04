@@ -14,9 +14,9 @@
 
 ## Install & Configure VoiceAttack
 
-The first step consist of installing VoiceAttack from Steam or by grabbing the installer at [https://voiceattack.com/](https://voiceattack.com/).
+The first step consists of installing VoiceAttack from Steam or by grabbing the installer at [https://voiceattack.com/](https://voiceattack.com/).
 
-When it's installed, it's recommanded to follow starting instruction / tutorial get the best experience possible, you can find additional information in their documentation at [https://voiceattack.com/VoiceAttackHelp.pdf](https://voiceattack.com/VoiceAttackHelp.pdf)
+When it's installed, it's recommended to start following the instructions / tutorial to get the best experience possible, You can find additional information in their documentation at [https://voiceattack.com/VoiceAttackHelp.pdf](https://voiceattack.com/VoiceAttackHelp.pdf)
 
 ## Installing the plugin
 
@@ -27,7 +27,7 @@ It should look like this:
 
 ## Enabling plugins in VoiceAttack
 
-Start VoiceAttack, on the main window you see a tool wrench icon at the bottom right, click on it to make the settings windows appear. On this new window you will need to make sure that the checkbox for **Enable Plugin Support** is enabled! Now save settings and restart VoiceAttack as asked.
+Start VoiceAttack, On the main window you'll see a tool wrench icon at the bottom right, Click on it to make the settings window appear. On this new window you will need to make sure that the checkbox for **Enable Plugin Support** is enabled! Now save settings and restart VoiceAttack as asked.
 
 ![](EN/ChatIntegrations/va_plugin_enabling.png)
 
