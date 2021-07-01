@@ -66,48 +66,99 @@ Only maps that **don’t exceed** this duration can be added to the queue.
 **Maximum** upload date of a map so that it can be added to the queue (i.e., maps uploaded later cannot be queued)
 
 # **4 - Chat commands**
+## User commands
 
-## !bsr
+### !bsr
+`Example: !bsr ff9`
+
+`Example: !bsr Smooth Criminal`
+
 Requests a map (by adding the map code or map name).
-Example: !bsr ff9
-Example: !bsr Smooth Criminal
 
-## !bsrhelp
+### !bsrhelp
 Displays a quick tutorial on “How to request a map?”.
 
-## !oops !wrongsong !wrong
-Cancels the last request.
-
-## !queue
-Displays unplayed request list with total duration.
-
-## !queuestatus
-Indicates if the queue is opened or closed (thus, if viewers can request or not), reamaining song count, and queue total duration.
-
-## !link
+### !link
 Displays the current map’s name and mapper’s name.
 The bot also looks for the map on BeatSaver. If the map is available, a link to it will be displayed to access it.
 
-## !modadd
-**Moderators** only. Requests a map, ignoring filters and blacklist.
+### !queue
+Displays unplayed request list with total duration.
 
-## !att
+### !queuestatus
+Indicates if the queue is opened or closed (thus, if viewers can request or not), reamaining song count, and queue total duration.
+
+### !oops !wrongsong !wrong
+Cancels the last request.
+
+## Moderator commands
+
+### !att
 **Moderators** only. Requests a map directly on top of the queue.
 
-## !mtt
-**Moderators** only. Moves a request on top of the queue (only works with map code).
+### !allow
+`Example: !allow ff9`
 
-## !block
+**Moderators** only. Whitelest a map, and make it ignore all filters when requested later (only works with map code).
+
+### !block
 **Moderators** only. Blacklists a map in the queue (only works with map code).
 
-## !remove
-**Moderators** only. Removes a map from the queue (only works with map code).
+### !bsrban
+`Example: !bsrban hardcpp`
 
-## !open
+**Moderators** only. Ban an user to requests.
+
+### !bsrbanmapper
+`Example: !bsrbanmapper oddloop`
+
+**Moderators** only. Ban a mapper from being requested.
+
+### !bsrunban
+`Example: !bsrunban hardcpp`
+
+**Moderators** only. Unban an user from requests.
+
+### !bsrbanmapper
+`Example: !bsrunbanmapper oddloop`
+
+**Moderators** only. Unban a mapper from requests.
+
+### !close
+**Moderators** only. Closes queue (disables requests).
+
+### !modadd
+**Moderators** only. Requests a map, ignoring filters and blacklist.
+
+### !mtt
+**Moderators** only. Moves a request on top of the queue (only works with map code).
+
+### !open
 **Moderators** only. Opens queue (enables requests).
 
-## !close
-**Moderators** only. Closes queue (disables requests).
+### !remap
+`Example (replace 25f request to 10377): !remap 25f 10377`
+
+`Example (remoave remaping of 25f): !remap 25f 25f`
+
+**Moderators** only. Allow to redirect all request from one map to an another one.
+
+### !remove
+**Moderators** only. Removes a map from the queue (only works with map code).
+
+### !sabotage
+`Example: !sabotage on`
+
+`Example: !sabotage off`
+
+**Moderators** only. Enable or disable LIV sabotages (bombs).
+
+### !songmsg
+`Example: !songmsg @hardcpp This is the raid request`
+
+`Example: !songmsg 10377 Enjoy this lightshow`
+
+**Moderators** only. Set a message for the streammer on a specific request.
 
 # **5 - Database file**
 
