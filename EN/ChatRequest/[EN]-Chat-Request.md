@@ -166,7 +166,11 @@ Cancels the last request.
 1. In OBS, add a Text (GDI+) source.
 2. In the properties of that new source, enable "Read from file" and select the file at this location:
 ```
-<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus_ChatRequest_SimpleQueue.txt
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus/ChatRequest/SimpleQueue.txt
+```
+or this one for queue status (open/closed)
+```
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus/ChatRequest/SimpleQueueStatus.txt
 ```
 3. Edit the visual properties to get a look you like.
 
@@ -174,7 +178,7 @@ Cancels the last request.
 
 Find the BeatSaberPlus.ini file in your UserData folder in your BeatSaber installation.
 ```
-<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus.ini
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus/ChatRequest/Config.json
 ```
 
 In that file, there are two lines you can edit:
@@ -184,6 +188,8 @@ Property | Description | Example
 ------------ | ------------- | -------------
 SimpleQueueFileCount | Number of songs to show in the queue | 10
 SimpleQueueFileFormat | Formatting of the queue |  %i - [%k] %n
+SimpleQueueStatusOpen | Message for when the queue is open | Queue is open!
+SimpleQueueStatusClosed | Message for when the queue is closed | Queue is closed!
 
 In the format, you can specify variables.
 
