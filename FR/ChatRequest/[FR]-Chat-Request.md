@@ -159,9 +159,9 @@ Variables | Description | Exemple
 %k | Clé BSR de la requête | 976b
 
 Par exemple, il est possible paramètrer ainsi:
-```ini
-SimpleQueueFileCount = 3
-SimpleQueueFileFormat = %i - [%k] %n | %m demandé par %r
+```json
+"SimpleQueueFileCount": 3,
+"SimpleQueueFileFormat": "%i - [%k] %n | %m demandé par %r"
 ```
 
 et le fichier texte ressemblera à ceci:
