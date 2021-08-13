@@ -123,15 +123,19 @@ Ce guide utilise OBS, mais avec un logiciel similaire, les étapes devraient êt
 1. Dans OBS, ajouter une source Text (GDI)+
 2. Dans les propriétés de cette source, activer "Read from file" et sélectionner ce fichier ci-dessous:
 ```
-<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus_ChatRequest_SimpleQueue.txt
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus/ChatRequest/SimpleQueue.txt
+```
+Ou celui la pour le status de la queue (ouvert / fermée)
+```
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus/ChatRequest/SimpleQueueStatus.txt
 ```
 3. Changer les les paramètres d'apparence à vos goûts
 
 **Configurer le contenu du fichier text**
 
-Trouver le fichier BeatSaberPlus.ini dans le dossier UserData dans votre installation de Beat Saber:
+Trouver le fichier Config.json dans le dossier suivant dans votre installation de Beat Saber:
 ```
-<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus.ini
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus/ChatRequest/Config.json
 ```
 
 Dans ce fichier, il y a deux lignes à modifier:
@@ -141,6 +145,8 @@ Propriété | Description | Exemple
 ------------ | ------------- | -------------
 SimpleQueueFileCount | Nombre de chansons à montrer dans la queue | 10
 SimpleQueueFileFormat | Formattage de la queue |  %i - [%k] %n
+SimpleQueueStatusOpen | Message pour quand la queue est ouverte | Les requests sont ouvertes!
+SimpleQueueStatusClosed | Message pour quand la queue est fermée | Les requests ne sont plus acceptées!
 
 Dans la variable de formattage, plusieurs variables sont utilisables:
 
