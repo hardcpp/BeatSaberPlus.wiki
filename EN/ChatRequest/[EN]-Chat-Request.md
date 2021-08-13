@@ -204,8 +204,8 @@ In the format, you can specify variables.
 For example, you can set the format like this:
 
 ```ini
-SimpleQueueFileCount = 3
-SimpleQueueFileFormat = %i - [%k] %n | %m requested by %r
+"SimpleQueueFileCount": 3
+"SimpleQueueFileFormat: "%i - [%k] %n | %m requested by %r"
 ```
 
 and the text file will look like this:
