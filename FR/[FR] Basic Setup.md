@@ -1,4 +1,4 @@
-[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki/Home-FR.md)
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki/Home-FR)
 #BeatSaberPlus (BS+)
 
 ## **Configuration de base**

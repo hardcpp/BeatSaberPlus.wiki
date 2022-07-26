@@ -1,4 +1,4 @@
-# BeatSaberPlus (BS+)  |  [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/Home-FR.md)
+# BeatSaberPlus (BS+)  |  [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/Home-FR)
 
 **Discord** https://discord.gg/63ebPMC (**Download, Support, Testing, Early releases** and cool new mods coming soon)
 
@@ -83,7 +83,7 @@ Note : The file is a zip file and contain some files. It contain differents opti
 
 3. Open Beat Saber and see the left panel that contain BeatSaberPlus mod. Click on them and you can see most of your modules disabled by default. Go to **setting** and enable your modules.
 
-4. If you are 
+<!-- -->
 
 **Modules enabled by default**  
  - Chat

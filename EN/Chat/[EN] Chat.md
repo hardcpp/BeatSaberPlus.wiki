@@ -44,7 +44,8 @@ Note:** When you hide the lock icon, it keeps the last status of the button. So 
  - **Show viewer count** :
 <picture style="display:flex;">
   <img alt="BeatSaberPlus_Twitch_link" src="Pictures/Chat/BeatSaberPlus_Chat_viewer_offline.png"  width="100px">
-</picture>This icon is next to your chat at the bottom right. When you are in streaming, you can show the number of your viewers count here. **(default:on)**
+</picture>This icon is next to your chat at the bottom right. When you are in streaming, you can show the number of your viewers count here.
+**(default:on)**
 
  - **Filter viewers commands** : Viewer commands begin with "!" are automatically hidden. If your bot is set with "!" at the beginning of the sentence, it will also be hidden **(default:Off)**
  - **Show follow events** : The follow events are highlighted in your ingame chat. The name of the follower are displayed **(default:On)**
