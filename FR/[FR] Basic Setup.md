@@ -26,4 +26,4 @@ Lorsque vous ajoutez votre première chaine dans **Channel 1**, une seconde entr
 Lorsque la configuration de votre bot est terminé, vous pouvez vérifier si vous voulez que la page web se lance au démarrage de Beat Saber avec **Launch Web App On Startup** et cliquez sur **Save** pour sauvegarder vos changements
 
 
-[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki/Home-FR.md)
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki/Home-FR)

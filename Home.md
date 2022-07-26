@@ -77,7 +77,7 @@ Before install the BeatSaberPlus mod, you must have the cores and libs dependenc
 
 1. Join my Discord server by [this link](https://discord.gg/63ebPMC) and go to the **bsplus-releases** channel to download the latest version of BeatSaberPlus !   
 
-Note : The file is a zip file and contain some files. It contain differents optionals modules but the modules depends **BeatSaberPlus.dll** file. Hot Fixes can be published in this channel. **See the module usefulness and features on top**
+	Note : The file is a zip file and contain some files. It contain differents optionals modules but the modules depends **BeatSaberPlus.dll** file. Hot Fixes can be published in this channel. **See the module usefulness and features on top**
 
 2. Extract all files or most files you need in **BeatSaber/Plugin** folder
 
