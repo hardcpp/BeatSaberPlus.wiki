@@ -3,7 +3,7 @@ Ce module vous permet de remplacer le bruit ambiant du menu par de la musique de
 Cette fonctionnalité vient avec une mini-interface de lecture (Capture d'écran ci-dessous) optionnelle vous permettant de contrôler la musique.
 
 # **1 - Interface**
-![](FR/MenuMusic/player.png)
+![](Pictures/MenuMusic/player.png)
 
 Le nom de la musique actuellement lue suit le format suivant : "Nom du mappeur - Nom de la map".
 
@@ -14,7 +14,7 @@ Les divers boutons vous permettent de jouer la musique précédente/suivante, ce
 Le petit engrenage en haut à droite vous permet d'accéder aux paramètres du module à tout moment.
 
 # **2 - Options générales**
-![](FR/MenuMusic/settings.png)
+![](Pictures/MenuMusic/settings.png)
 
 Le bouton **Reload songs** en bas des paramètres vous permet de rafraîchir la liste des fichiers audio dans **CustomMenuSongs** si vous avez activé l'option [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder).
 

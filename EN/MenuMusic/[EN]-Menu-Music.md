@@ -3,7 +3,7 @@ This module enables you to replace ambient noise with music from your custom son
 This feature comes with a small optional interface (See screenshot below) that enables you to control the music.
 
 # **1 - Interface**
-![](FR/MenuMusic/player.png)
+![](Pictures/MenuMusic/player.png)
 
 The current music's name is formatted as follows: "Mapper name - Map name".
 
@@ -14,7 +14,7 @@ The left and right buttons allow you to go back to the previous/next song, and t
 The small gear button on the top right corner enables you to access the module's settings at any time.
 
 # **2 - General options**
-![](EN/MenuMusic/settings.png)
+![](Pictures/MenuMusic/settings.png)
 
 If the [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder) option is enabled, the **Reload songs** button on the bottom of the Settings screen allows you to refresh the list of the audio files in **CustomMenuSongs**.
 
