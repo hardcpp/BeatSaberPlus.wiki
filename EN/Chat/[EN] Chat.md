@@ -35,17 +35,17 @@ On this panel, you can customize the behavior of your chat display. The diferent
 
  - **Align with floor on move** : <!--When you move the chat with your hand, the chat align automatically -->
  - **Show lock icon for movement** :
- <picture style="display:flex;">
-  <img alt="BeatSaberPlus_Twitch_link" src="Pictures/Chat/BeatSaberPlus_Chat_lock.png"  width="30px">
-</picture>You can hide/show the lock icon with this option. This lock icon are on right bottom of your chat. If it's grayed out, you can move the chat and if it's not greyed out, you can't move this panel **(default:on)
-Note:** When you hide the lock icon, it keeps the last status of the button. So if it's greyed before you hide the lock icon, the chat can move after you hide this icon
+  <picture style="display:flex;">
+    <img alt="BeatSaberPlus_Twitch_link" src="Pictures/Chat/BeatSaberPlus_Chat_lock.png"  width="30px">
+  </picture>You can hide/show the lock icon with this option. This lock icon are on right bottom of your chat. If it's grayed out, you can move the chat and if it's not greyed out, you can't move this panel **(default:on)
+  Note:** When you hide the lock icon, it keeps the last status of the button. So if it's greyed before you hide the lock icon, the chat can move after you hide this icon
 
  - **Follow environement rotation** : When you playing 360/90° maps, the chat can follow you with the note rotation **(default:On)**
  - **Show viewer count** :
-<picture style="display:flex;">
-  <img alt="BeatSaberPlus_Twitch_link" src="Pictures/Chat/BeatSaberPlus_Chat_viewer_offline.png"  width="100px">
-</picture>This icon is next to your chat at the bottom right. When you are in streaming, you can show the number of your viewers count here.
-**(default:on)**
+  <picture style="display:flex;">
+    <img alt="BeatSaberPlus_Twitch_link" src="Pictures/Chat/BeatSaberPlus_Chat_viewer_offline.png"  width="100px">
+  </picture>This icon is next to your chat at the bottom right. When you are in streaming, you can show the number of your viewers count here.
+  **(default:on)**
 
  - **Filter viewers commands** : Viewer commands begin with "!" are automatically hidden. If your bot is set with "!" at the beginning of the sentence, it will also be hidden **(default:Off)**
  - **Show follow events** : The follow events are highlighted in your ingame chat. The name of the follower are displayed **(default:On)**
