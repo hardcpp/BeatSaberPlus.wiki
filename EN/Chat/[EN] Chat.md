@@ -13,7 +13,7 @@ By default in your first mod starting, the Chat module is activated.
 If the module is not activated, like another mod you you need to activate it in **BeatSaberPlus -> Settings -> Chat** button
 ## **Setup**
 
-If you haven't linked your Twitch account with BeatSaberPlus, go to [[EN] Basic Setup](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Basic-Setup.md)
+If you haven't linked your Twitch account with BeatSaberPlus, go to [[EN] Basic Setup](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Basic-Setup)
 
 #### **Center panel**  
 <picture style="display:flex;">
@@ -33,7 +33,7 @@ On this panel, you can customize your chat display. The diferents input can do :
 </picture>  
 On this panel, you can customize the behavior of your chat display. The diferents input can do :
 
- - **Align with floor on move** : When you move the chat with your hand, the chat align automatically 
+ - **Align with floor on move** : <!--When you move the chat with your hand, the chat align automatically -->
  - **Show lock icon for movement** :
  <picture style="display:flex;">
   <img alt="BeatSaberPlus_Twitch_link" src="Pictures/Chat/BeatSaberPlus_Chat_lock.png"  width="30px">
@@ -52,7 +52,7 @@ Note:** When you hide the lock icon, it keeps the last status of the button. So 
  - **Show subscription events** : The subscription events are highlighted in your ingame chat. The name of the subscriber are displayed **(default:On)**
  - **Show bit cheering events** : The follow events are highlighted in your ingame chat. The name of the subscriber are displayed with the bits amount **(default:On)**
  - **Show channel points event** : The follow events are highlighted in your ingame chat. The name of the channel point are displayed with the points amount **(default:On)**
- - **Filter broadcaster commands** : The broadcaster commands like the bot answers are hidden
+ - **Filter broadcaster commands** : <!--The broadcaster commands like the bot answers are hidden-->
 
 
  You can now fully use your Chat module !! Enjoy !

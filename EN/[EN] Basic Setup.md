@@ -14,7 +14,9 @@ Click on **Get new Token** and an another tab opens.
  - If you are not connected on Twitch, a form to connect with your Twitch account appears. Log in with this form and when you are connected, you are returned to the previous page of BS+. The Oauth[^1] id is completed
 - When you are already connected to your Twitch account, he Oauth id are completed automatically
 
-NOTE : With the Chat Request, don't use your stream account but use an another account to give a safe option(with moderator and editor permissions). The account used will be your bot.
+NOTE :
+The Oauth id is a unique identifier allowing the bot to connect to the associated Twitch account
+With the Chat Request, don't use your stream account but use an another account to give a safe option(with moderator and editor permissions). The account used will be your bot.
 If you use your stream account, you have a safe button in the Chat request integration to protect your account
 #### Step 2
 In the **Twitch Channels** part, you can add most of channels. This channel added are looking by the bot. You can remove it with this page everytime
@@ -22,6 +24,5 @@ When you put your first channel in **Channel 1**, a second input appears when yo
 #### Step 3
 When your bot setup is completed, you can check if you want launch the web app on startup and click on **Save**
 
-[^1]: The Oauth id is a unique identifier give by Twitch. It can give  fourni par Twitch qui permet la liaison entre un bot et votre compte Twitch
 
 [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
