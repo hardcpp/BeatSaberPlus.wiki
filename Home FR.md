@@ -53,7 +53,7 @@ IMPORTANT Lorsque vous activez le module Multiplayer+, vous pouvez le configurer
 	 - Joue n'importe quelle musique provenant de vos musiques custom ou votre propre selection de musique !
 	 - L'interface du lecteur s'affiche dans le menu de gauche avec les boutons Précédent/Aléatoire/Lecture/Pause/Suivant et avec un sélecteur de volume
 	 - Supporte les fichiers **EGG/OGG**.
- - **Multiplayer+:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#multiplayer-plus))
+ - **Multiplayer+:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#multiplayer-plus))  
 	Nous sommes en train de faire un Multijoueur séparé pour Beat Saber. Il possède plusieurs fonctionnalités pour les joueurs et les streameurs. Cette partie de BS+ est en cours de développement mais vous pouvez dès maintenant tester et créer vos propres parties ! Des améliorations de la stabilité et des performances ont été éffectuées pour une meilleure expérience !
 	 - Fonctionnalités de base comme les Parties rapides, la création de parties, l'utilisation d'un code d'invitation et la recherche de parties avec recherche de base
 	 - Dans vos parties, vous pouvez changer le code de la partie, masquer et afficher le code, jouer jusqu'à 20 personnes (40 avec un patreon présent)
@@ -78,7 +78,7 @@ Avant d'installer le mod BeatSaberPlus, vous devez avoir les dépendances et lib
 
 1. Rejoinez mon serveur Discord par [ce lien](https://discord.gg/63ebPMC) et rendez-vous sur le salon **bsplus-releases** pour télécharger la dernière version de BeatSaberPlus !   
 
-Note : Ce fichier est un fichier qui contient plusieurs fichiers. Il contient différents modules optionels mais ces modules dépendent du fichier **BeatSaberPlus.dll**. Les correctifs rapides peuvent être publiés dans ce canal. **Voir l'utilité et les fonctionnalités de chaque module en haut**
+	Note : Ce fichier est un fichier qui contient plusieurs fichiers. Il contient différents modules optionels mais ces modules dépendent du fichier **BeatSaberPlus.dll**. Les correctifs rapides peuvent être publiés dans ce canal. **Voir l'utilité et les fonctionnalités de chaque module en haut**
 
 2. Extraire tous les fichiers ou les fichiers dont vous avez besoin dans le dossier **BeatSaber/Plugin**
 
@@ -258,13 +258,11 @@ SOFTWARE.
 # **3 - Modules**
 
 ## **Chat**
-See all events in the Twitch Chat like channel points, bits and more !  
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat)
 
 ## **Chat Emote Rain**
-Create an emote rain in your game and customize it
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Emote-Rain)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Emote-Rain)

@@ -5,7 +5,7 @@
 When you launch the game with the BeatSaberPlus mod at the first time, a page with this link **http://localhost:8339/** opens(see the picture on bottom)  
 IMPORTANT Beat saber must be open for this page work and if you have only the BeatSaberPlus file, this page doesn't launch. You must have one of the Twitch plugin like **[Chat](https://github.com/hardcpp/BeatSaberPlus/wiki#chat), [ChatEmoteRain](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-emote-rain), [ChatRequest](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-request), et [ChatIntegrations](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-integrations)** files for it work  
 <picture>
-  <img alt="BeatSaberPlus_Twitch_link" src="/Pictures/BeatSaberPlus_Twitch_link.png" width="400px">
+  <img alt="BeatSaberPlus_Twitch_link" src="Pictures/BeatSaberPlus_Twitch_link.png" width="400px">
 </picture>
 You must have 3 part on this page.
 #### Step 1  
