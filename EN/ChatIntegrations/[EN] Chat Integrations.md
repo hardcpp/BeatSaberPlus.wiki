@@ -23,17 +23,17 @@ When it's installed, it's recommended to start following the instructions / tuto
 First, close VoiceAttack. Grab the latest version of the plugin here **[BeatSaberPlus_VoiceAttackM.dll](https://plugin.beatsaberplus.com/BeatSaberPlus_VoiceAttackM.dll)**, when you have the DLL go to VoiceAttack installation folder, you should see an "**App**" folder, go inside this folder and create a folder called "**BeatSaberPlus**", go into the folder you created and put the **DLL** you have downloaded into this folder.
 
 It should look like this:
-![](EN/ChatIntegrations/va_plugin_folder.png)
+![](Pictures/ChatIntegrations/va_plugin_folder.png)
 
 ## Enabling plugins in VoiceAttack
 
 Start VoiceAttack, On the main window you'll see a tool wrench icon at the bottom right, Click on it to make the settings window appear. On this new window you will need to make sure that the checkbox for **Enable Plugin Support** is enabled! Now save settings and restart VoiceAttack as asked.
 
-![](EN/ChatIntegrations/va_plugin_enabling.png)
+![](Pictures/ChatIntegrations/va_plugin_enabling.png)
 
 If everything worked you should see some BeatSaberPlus message in the logs
 
-![](EN/ChatIntegrations/va_plugin_log.png)
+![](Pictures/ChatIntegrations/va_plugin_log.png)
 
 ## Creating you first voice command
 
@@ -43,7 +43,7 @@ Next click on **New Command** button, a new window will appear, on top you will 
 
 It's now time to test it, now say **"My first command"** on your mic, if everything worked you should see it appear in the main window with a green square!
 
-![](EN/ChatIntegrations/va_command_creation.png)
+![](Pictures/ChatIntegrations/va_command_creation.png)
 
 ## Binding to BeatSaberPlus
 
@@ -51,5 +51,5 @@ Now that the command is created, go to BeatSaber, BeatSaberPlus, ChatIntegration
 
 In the middle of the screen you will see the details about the event you just created and a **"Rebind"** button, click on it and say to your mic **"My first command"**. If everything worked BS+ should catch it and show you it did get bind to the event! You can now configure your event and add conditions & actions.
 
-![](EN/ChatIntegrations/va_bs_a.png)
-![](EN/ChatIntegrations/va_bs_b.png)
+![](Pictures/ChatIntegrations/va_bs_a.png)
+![](Pictures/ChatIntegrations/va_bs_b.png)

@@ -1,10 +1,10 @@
 The Chat Request module enables viewers to request maps to the streamer in their Twitch chat. When a request is carried out, it is added to the request queue. The streamer only has to open the waiting queue and click on the song to download it and play the map.
 
 # **1 - Interface**
-![](EN/ChatRequest/interface.jpg)
+![](Pictures/ChatRequest/interface.jpg)
 
 # **2 - General settings**
-![](EN/ChatRequest/settings_main.png)
+![](Pictures/ChatRequest/settings_main.png)
 
 ## **User max request**
 The maximum number of requests a viewer can carry simultaneously.
@@ -31,7 +31,7 @@ The number of songs displayed when the « !queue » command is executed.
 Cooldown (in seconds) before re-enabling the « !queue » command.
 
 # **3 - Filter settings**
-![](EN/ChatRequest/settings_filters.png)
+![](Pictures/ChatRequest/settings_filters.png)
 
 ## **NJS min**
 The **minimum** NJS (Note Jump Speed) that a map must have to be added to the queue.

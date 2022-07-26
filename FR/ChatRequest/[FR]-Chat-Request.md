@@ -1,10 +1,10 @@
 Le module Chat Request permet aux spectateurs de request des maps au streamer directement dans son chat Twitch. Quand une request est effectuée, elle est ajoutée à la file d’attente. Le streamer n’a donc plus qu’à ouvrir la file d’attente et cliquer directement sur la request pour télécharger et jouer la map.
 
 # **1 - Interface**
-![](FR/ChatRequest/interface.jpg)
+![](Pictures/ChatRequest/interface.jpg)
 
 # **2 - Options générales**
-![](FR/ChatRequest/settings_main.png)
+![](Pictures/ChatRequest/settings_main.png)
 
 ## **User max request**
 Nombre maximum de request en attente par personne dans le chat.
@@ -31,7 +31,7 @@ Nombre de musiques affichées lors de la commande « !queue »
 Délais (en secondes) avant de pouvoir utiliser de nouveau la commande « !queue »
 
 # **3 - Options Filtres**
-![](FR/ChatRequest/settings_filters.png)
+![](Pictures/ChatRequest/settings_filters.png)
 
 ## **NJS min**
 Le NJS (Note Jump Speed) minimum pour qu'une map soit ajoutable à la queue. 
