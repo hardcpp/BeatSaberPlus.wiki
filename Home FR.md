@@ -258,17 +258,19 @@ SOFTWARE.
 # **3 - Modules**
 
 ## **Chat**
+Voyez tous les éléments de votre chat Twitch en jeu comme les points de chaine, les bits et plus encore !
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat)
 
 ## **Chat Emote Rain**
+Créez une pluie d'emotes dans votre jeu et personnalisez-la !
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Emote-Rain)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Emote-Rain)
 
 ## **Chat Request**
-The Chat Request module enables viewers to request maps to the streamer in their Twitch chat. When a request is carried out, it is added to the request queue. The streamer only has to open the waiting queue and click on the song to download it and play the map.
+Le module de Chat Request permet à vos viewers de vous envoyer des maps grace au chat Twitch. Lorsque la request est effectuée, elle est mise en file d'attente. Le streamer n'a qu'à ouvrir la file d'attente et cliquer sur la musique pour la télécharger et jouer la map.
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Request)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Request)
@@ -281,31 +283,31 @@ Si je ne dis pas de bêtises, c'est à retirer
 -->
 
 ## **Chat Integrations**
-This plugin contain most events and actions for streamers. Viewers can do some interacts with you in chat and doing actions ingame
+Ce plugin contient quelques événements et actions pour les interactions viewers à streamers. Les viewers peuvent effectuer quelques interactions dans le chat pour que l'action s'effectue en jeu
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Integrations)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Integrations)
 
 ## **Game Tweaker**
-This module allow you to customize your game experience, customize and remove some base game features
+Ce module vous permet de personnaliser votre expérience de jeu, personnaliser et retirer des fonctionnalités de base du jeu
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Game-Tweaker)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Game-Tweaker)
 
 ## **Multiplayer Plus**
-Under development. A magic mod is coming 
+Encore en développement, un magnifique mod arrive !
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Multiplayer-Plus)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Multiplayer-Plus)
 
 ## **Menu Music**
-This module enables you to replace ambient noise with music from your custom songs or CustomMenuSongs folder.
+Ce module vous permet de remplacer la musique ambiante du jeu par une musique personnalisé ou de votre liste de musique custom
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Menu-Music)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Menu-Music)
 
 ## **Note Tweaker**
-This module enables you to do changes about any parts of notes(arrow, dots, bombs,...)
+Ce module vous permet de faire des changements à propos de n'importe quel partie des notes(flèches, dots, bombs,...)
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Note-Tweaker)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Note-Tweaker)
