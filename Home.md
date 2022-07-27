@@ -14,53 +14,56 @@ IMPORTANT When you enable Multiplayer+ module, you can setup then in BeatSaberPl
  - **Chat:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat))
 	 - Display in game your twitch chat (FFZ & BTTV support).
 	 - **Emotes cache system to save bandwidth on game start!** 
-	 - See subscriptions, follow, raid, bits events, channel point reward reedeming and Hype Trains !
-	 - See predictions and pools too
-	 - See next to chat if you are online or not and the actual viewer count.
+	 - See subscriptions, follow, raid, bits events, channel redeems (channel points).
+	 - Twitch: Polls, Predictions(bets), HypeTrains
+	 - Viewer count.
 	 - Hide/show messages started with "!"
 	 - Lot of customization options (Color, Size, Filter TTS messages, hide specific events...).
  - **ChatEmoteRain:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-emote-rain))
 	 - See emotes used in chat raining in game!
 	 - Support **GIF / APNG / PNG** files.
-	 - Support animated emotes from BTTV.
 	 - Custom emote rain when someone subscribe to your Twitch channel.
 	 - Advanced configuration options.
- - **ChatRequest:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-request))
-	 - New chat request system that allow your viewers to make requests with [https://beatsaver.com/](https://beatsaver.com/) website like "!bsr key".
-	 - Display information about all difficulties for a song including NPS/Offset.
-	 - Display song description, votes, upload date when you select a song.
-	 - Buttons to send information about current selected song to your chat or open it in beatsaver.com.
-	 - History & blacklist tab that let you see your request history and manage your blacklist.
-	 - **An intelligent "!link" command that show current played song or last one and provide a link to beatsaver.com if the map is public, the command also works outside of request and in multiplayer!**
  - **ChatIntegration:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-integrations))
  	 - Make some differents actions with events
 	 - Events can use -> **Chat events / Level status / VoiceAttackCommands(plugin install requied)**
 	 - Conditions -> **Chat Request / Event enabled ? / Playing map ? / Cooldown / OBS Status**
 	 - Actions -> **Camera2 / Chat / EmoteRain / Event / GamePlay / Misc(waiting events) / NoteTweaker(profile changing) / OBS interact / SongChartVisualizer / Twitch**
 	 - Inputs with the physical keyboard are available to change commands or channel point informations
+ - **ChatRequest:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-request))
+	 - Chat request system that allow your viewers to make requests with [https://beatsaver.com/](https://beatsaver.com/) website.
+	 - Display information about all difficulties for a song including NPS/Offset.
+	 - Display song description, votes, upload date when you select a song.
+	 - Display scores on song when you over one.
+	 - User, Mapper, Song ban system
+	 - Safe mode that hide any sensitive informations (Song name, artist, uploader..)
+	 - History & blacklist tab that let you see your request history and manage your blacklist.
+	 - **An intelligent "!link" command that show current played song or last one and provide a link to beatsaver.com if the map is public, the command also works outside of request and in multiplayer!**
  - **GameTweaker:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#game-tweaker))
 	 - **Can remove note debris even with the Liv capture**.
 	 - **Can remove cut particles, obstacles particles, floor burn particles, floor burn effects, saber clash particles, world particles.**
+	 - **Precise reaction time (AKA offset) selection**
+	 - **Add an override light intensity option that let you boost/dim lights from 0% to 2000% (also work in static lights).**
 	 - Can remove BTS/LinkinPark assets in a play environment, FullCombo loss animation, Editor button on the main menu, Promotional content from the menu.
 	 - Can remove fake 360 like levels in standard ones.
 	 - Can re-order player options menu for better accessibility.
-	 - **Add an override light intensity option that let you boost/dim lights from 0% to 2000% (also work in static lights).**
 	 - Can automatically clean all old logs entry from your game folder to keep it clean.
 	 - Can add keyboard bindings to pause/continue/restart/exit a song in FPFC mode.
  - **MenuMusic:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#menu-music))
 	 - Replace menu ambient sounds with music!
-	 - Play any songs from your custom levels or you own selection of music!
+	 - Play any songs from your custom levels or your own selection of music!
 	 - Player interface shows in the menu on left with Prev/Random/Play/Pause/Next buttons and with a volume selector.
 	 - Supports **EGG/OGG** files.
+	 - **A play button to play the current song level**.
  - **Multiplayer+:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#multiplayer-plus))
-	We are making a separate Multiplayer for Beat Saber. It can have some functionalities for players and streamers. This part of BS+ is under development, but players can now test and play it now. Stability and performance improvements have been seen for a better experience !
-	 - Functionalities work for Quick Play, Server creation, Joining code and room finding with basic search
-	 - In the rooms, you can change room code, hide and show the code, play up to 20 peoples (30 with one patreon present)
-	 - With your multiplayer+ setup, you can give permission to Moderator, Vip or user to show the code in chat with "!room" command
+	 - Basic features included like Quick Play, Server creation, Joining code and room finding with basic search
+	 - In the rooms, you can change room code, hide and show the code, play up to 20 people (40 with one patreon present)
+	 - With your multiplayer+ setup, you can manage the permission for Mods, Vips or users to be able to get the code in chat with ‘!room’ or no
 	 - Custom Songs with BeatSaver support
 	 - ScoreSaber and BeatLeader support
-	 - Noodle & Chroma & 360/90 maps support
-	 - In game avatars & movement sync (Require a Patreon in the lobby)
+	 - Noodle/Chroma & 360/90 maps support
+	 - In game avatars & movement sync
+	 - An option inside the room to see/not see other player while playing included
  - **NoteTeaker:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#note-tweaker))   
 	 - Profiles can be created and [ChatIntegrations](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-integrations) can switch it with your events
 	 - Changing any parts of notes like dots(with sliders or not), arrow, arcs, note or bomb scale
@@ -296,7 +299,7 @@ This module allow you to customize your game experience, customize and remove so
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Game-Tweaker)
 
 ## **Multiplayer Plus**
-Under development. A magic mod is coming 
+Player with your friends with this module ! It's under developpement but you can play now
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Multiplayer-Plus)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Multiplayer-Plus)
