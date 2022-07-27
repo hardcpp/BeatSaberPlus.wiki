@@ -16,36 +16,37 @@ IMPORTANT Lorsque vous activez le module Multiplayer+, vous pouvez le configurer
 	 - Affiche votre chat Twitch dans votre jeu (FFZ & BTTV support).
 	 - **Système de cache d'emotes pour garder votre bande passante lors du démarrage du jeu !** 
 	 - Affichage des abonnements, des follows, des raids, des bits, les récompenses de points de chaine et les Trains  <!-- Train compris ? -->
-	 - Affiche aussi les prédictions et les sondages
+	 - Affiche aussi les prédictions, les sondages et les trains
 	 - Affiche le nombre de viewers.
 	 - Cache ou affiche les messages commençant par "!"
-	 - Beaucoup d'options de personnalisation (Color, Size, Filter TTS messages, hide specific events...).
+	 - Beaucoup d'options de personnalisation (Couleur, Grandeur, Filtrage des messages du TTS, cacher des évènements spécifiques, etc ...).
  - **ChatEmoteRain:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-emote-rain))
 	 - Affiche les emotes utilisés dans le chat pour les faire pleuvoir en jeu !
 	 - Support ldes fichiers **GIF / APNG / PNG**.
-	 - Support des emotes animés de BTTV.
 	 - Pluie d'emote personnalisable lorsque quelqu'un s'abonne à votre chaine Twitch.
 	 - Options de configurations avancées.
- - **ChatRequest:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-request))
-	 - Système de request avec le chat qui permet à vos viewers d'effectuer des requests avec le site [https://beatsaver.com/](https://beatsaver.com/) comme "!bsr key" dans votre chat.
-	 - Affiche les informations sur toutes les difficultées d'une musique qui inclu NPS/Offset.
-	 - Affiche la description des musiques, les votes et la date de publication lorsque vous sélectionnez une musique.<!--- Buttons to send information about current selected song to your chat or open it in beatsaver.com. -->
-	 - Un onglet Historique & Liste noire qui vous permet de voir l'historique de vos demandes et de gérer votre liste noire.
-	 - **Une commande intelligente "!link" permet de voir la musique actuelle jouée ou bien le dernier son joué et créé un lien vers beatsaver.com si la map est publique. La commande fonctionne également en dehors des requests(par éxemple si l'utilisateur ne streame pas mais que son jeu est ouvert) et en multijoueur!**
  - **ChatIntegration:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-integrations))
 	 - Fait des actions différentes avec événements
 	 - Les évènements que vous pouvez utiliser -> **Chat events / Level status / VoiceAttackCommands(plugin install requied)**
 	 - Les conditions -> **Chat Request / Event enabled ? / Playing map ? / Cooldown / OBS Status**
 	 - Les actions -> **Camera2 / Chat / EmoteRain / Event / GamePlay / Misc(waiting events) / NoteTweaker(profile changing) / OBS interact / SongChartVisualizer / Twitch**
 	 - Les saisies avec le clavier physique est disponible pour changer les commandes ou les informations de point de chaine
+ - **ChatRequest:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-request))
+	 - Système de request avec le chat qui permet à vos viewers d'effectuer des requests avec le site [https://beatsaver.com/](https://beatsaver.com/) comme "!bsr key" dans votre chat.
+	 - Affiche les informations sur toutes les difficultées d'une musique qui inclu NPS/Offset.
+	 - Affiche la description des musiques, les votes et la date de publication lorsque vous sélectionnez une musique.<!--- Buttons to send information about current selected song to your chat or open it in beatsaver.com. -->
+	 - Permet de cacher des informations sensibles d'une map (Titre, artiste, uploader..)
+	 - Un onglet Historique & Liste noire qui vous permet de voir l'historique de vos demandes et de gérer votre liste noire.
+	 - **Une commande intelligente "!link" permet de voir la musique actuelle jouée ou bien le dernier son joué et créé un lien vers beatsaver.com si la map est publique. La commande fonctionne également en dehors des requests(par éxemple si l'utilisateur ne streame pas mais que son jeu est ouvert) et en multijoueur!
+	 Vous pouvez trouvez d'autres commandes utiles sur [le wiki](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Request#4---chat-commands)**
  - **GameTweaker:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#game-tweaker))
 	 - **Peut retirer les débris des notes même sur la capture Liv**.
 	 - **Peut retirer les particules de découpe, d'obstacles, de découpe au sol, des rapprochement des sabres et de l'environnement du jeu.**
+	 - **Utilise une option d'intensité lumineuse prioritaire qui vous permet d'augmenter/d'atténuer les lumières de 0% à 2000%(fonctionne également dans les lumières statiques).**
 	 - Peut retirer les ressources BTS/LinkinPark dans l'environnement de jeu, l'animation de perte FullCombo, le bouton d'édition et les publicités de Beat Saber dans le menu principal
 	 - Peut retirer les faux niveaux à 360° dans les niveaux standards.
 	 - Peut retirer les publicités de Beat Saber dans le menu principal
 	 - Peut modifier la disposition du menu principal pour une accéssibilité optimisée
-	 - **Utilise une option d'intensité lumineuse prioritaire qui vous permet d'augmenter/d'atténuer les lumières de 0% à 2000%(fonctionne également dans les lumières statiques).**
 	 - Peut automatiquement retirer l'accumulation de logs de votre dossier de jeu pour le garder propre(possibilité de régler le nombre de fichiers à garder avant suppression).
 	 - Peut associer des touches du clavier pour pause/continuer/recommencer/stopper une musique avec l'option FPFC
  - **MenuMusic:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#menu-music))
@@ -53,8 +54,7 @@ IMPORTANT Lorsque vous activez le module Multiplayer+, vous pouvez le configurer
 	 - Joue n'importe quelle musique provenant de vos musiques custom ou votre propre selection de musique !
 	 - L'interface du lecteur s'affiche dans le menu de gauche avec les boutons Précédent/Aléatoire/Lecture/Pause/Suivant et avec un sélecteur de volume
 	 - Supporte les fichiers **EGG/OGG**.
- - **Multiplayer+:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#multiplayer-plus))  
-	Nous sommes en train de faire un Multijoueur séparé pour Beat Saber. Il possède plusieurs fonctionnalités pour les joueurs et les streameurs. Cette partie de BS+ est en cours de développement mais vous pouvez dès maintenant tester et créer vos propres parties ! Des améliorations de la stabilité et des performances ont été éffectuées pour une meilleure expérience !
+ - **Multiplayer+:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#multiplayer-plus)  
 	 - Fonctionnalités de base comme les Parties rapides, la création de parties, l'utilisation d'un code d'invitation et la recherche de parties avec recherche de base
 	 - Dans vos parties, vous pouvez changer le code de la partie, masquer et afficher le code, jouer jusqu'à 20 personnes (40 avec un patreon présent)
 	 - Avec votre configuration de Multiplayer+, vous pouvez attribuer une permission au modérateur, au vip ou aux viewers pour afficher le code de la room avec la commande "!room"
@@ -62,6 +62,7 @@ IMPORTANT Lorsque vous activez le module Multiplayer+, vous pouvez le configurer
 	 - Supporte Score Saber et BeatLeader
 	 - Supporte les maps Noodle, Chroma et 360/90°
 	 - Les avatars en jeu avec synchronisation des mouvements
+	 - Une option dans vos room permet de cacher ou d'afficher tous les autres joueurs pendant une partie
  - **NoteTeaker:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#note-tweaker))   
 	 - Des profils peuvent être créés et [ChatIntegrations](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-integrations) peut changer de profils
 	 - Changer toutes les parties des notes comme les points (avec des slides ou non), les flèches, les arcs, l'echelle des notes ou des bombes
