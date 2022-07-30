@@ -29,6 +29,23 @@ The versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 of Beat Saber can be used wi
 </p>
 </details>
 
+<details><summary><strong>Is BS+ available for Oculus Quest? (BeatSaber Stand Alone)</strong></summary>
+<p>
+
+BS+ and all modules are only available for the PC version of Beat Saber.
+
+</p>
+</details> 
+
+<details><summary><strong>Where can i download BeatSaber+</strong></summary>
+<p>
+
+In **bsplus-releases** on Discord
+See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for more informations !
+
+</p>
+</details>
+
 
 
 #### MultiplayerPlus

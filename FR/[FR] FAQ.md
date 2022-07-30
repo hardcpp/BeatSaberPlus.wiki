@@ -29,6 +29,23 @@ Note : A chaque mise à jour, HardCPP affiche les versions compatibles dans le n
 </p>
 </details>
 
+<details><summary><strong>Est-ce que BS+/MP+ est disponible pour Oculus Quest ?</strong></summary>
+<p>
+
+BS+ et tous les modules ne sont disponibles que pour la version PC de Beat Saber.
+
+</p>
+</details> 
+
+<details><summary><strong>Où puis-je télécharger BeatSaber+</strong></summary>
+<p>
+
+Dans **bsplus-releases** sur Discord  
+Voir [ici](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) pour plus d'informations !
+
+</p>
+</details>
+
 
 
 #### MultiplayerPlus
