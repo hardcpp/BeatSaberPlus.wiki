@@ -10,7 +10,7 @@ This module of Beat Saber Plus can show differens elements in Beat Saber like ch
  - Lot of customization options (Color, Size, Filter TTS messages, hide specific events...).
 ## **Enable it**
 By default in your first mod starting, the Chat module is activated.
-If the module is not activated, like another mod you you need to activate it in **BeatSaberPlus -> Settings -> Chat** button
+If the module is not activated, like another mod you need to activate it in **BeatSaberPlus -> Settings -> Chat** button
 ## **Setup**
 
 If you haven't linked your Twitch account with BeatSaberPlus, go to [[EN] Basic Setup](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Basic-Setup)
@@ -50,8 +50,8 @@ On this panel, you can customize the behavior of your chat display. The diferent
  - **Filter viewers commands** : Viewer commands begin with "!" are automatically hidden. If your bot is set with "!" at the beginning of the sentence, it will also be hidden **(default:Off)**
  - **Show follow events** : The follow events are highlighted in your ingame chat. The name of the follower are displayed **(default:On)**
  - **Show subscription events** : The subscription events are highlighted in your ingame chat. The name of the subscriber are displayed **(default:On)**
- - **Show bit cheering events** : The follow events are highlighted in your ingame chat. The name of the subscriber are displayed with the bits amount **(default:On)**
- - **Show channel points event** : The follow events are highlighted in your ingame chat. The name of the channel point are displayed with the points amount **(default:On)**
+ - **Show bit cheering events** : The bits events are highlighted in your ingame chat. The name of the donnor are displayed with the bits amount **(default:On)**
+ - **Show channel points event** : The channel point events are highlighted in your ingame chat. The name of the channel point are displayed with the points amount **(default:On)**
  - **Filter broadcaster commands** : <!--The broadcaster commands like the bot answers are hidden-->
 
 
