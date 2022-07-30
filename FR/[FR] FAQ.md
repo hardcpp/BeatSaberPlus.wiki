@@ -96,7 +96,7 @@ Voir [ici](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) pou
 
 </p>
 </details><br>
-Any help to complete this page is welcome. Please contact JBSAN3#3671 on Discord to add information to this page
+Tout aide pour compléter cette page est la bienvenue. Veuillez contacter JBSAN3#3671 sur Discord pour ajouter des informations à cette page
 <br><br>
 
 [Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)  
