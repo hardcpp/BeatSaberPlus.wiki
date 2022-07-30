@@ -1,5 +1,5 @@
 [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
-# **Chat Module**  
+# **FAQ | [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-FAQ)**  
 ### FAQ of the BeatSaber+ mod !  
 
 <details><summary><strong>Can i have both multiplayer mods installed, will they work together</strong></summary>

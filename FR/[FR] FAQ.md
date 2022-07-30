@@ -1,6 +1,6 @@
 [Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)
-# **Chat Module**  
-### FAQ of the BeatSaber+ mod !  
+# **FAQ | [English version](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-FAQ)**
+### FAQ du mod BeatSaber+ !  
 
 <details><summary><strong>Puis-je avoir les deux mods multijoueurs installés, fonctionneront-ils ensemble</strong></summary>
 <p>
