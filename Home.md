@@ -322,3 +322,6 @@ This module make a little graph for you to see the map difficulty in time when y
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Chart-Visualizer)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Song-Chart-Visualizer)
+
+
+# **For other questions, see the FAQ [Here](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-FAQ)**

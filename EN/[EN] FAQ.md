@@ -20,11 +20,14 @@ No, The two mods use two seperate servers/services. at this time you would need 
 </p>
 </details>
 
-<details><summary><strong>Where can i download BeatSaber+/Multiplayer+</strong></summary>
+<details><summary><strong>How to use Multiplayer+</strong></summary>
 <p>
 
-In bsplus-releases on Discord
-See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for more informations !
+When you enable Multiplayer+ module, you can setup then in BeatSaberPlus -> Multiplayer+. To use the Multiplayer+ mod, don't use the **Online** button but use the **Multiplayer+** button on the left panel !
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_Twitch_Chat_Center" src="Pictures/FAQ/Accessing_MultiplayerPlus_mod_panel.png"  width="500px">
+</picture>  
+
 
 </p>
 </details>
@@ -33,6 +36,15 @@ See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for
 <p>
 
 BS+ and MP+ are only available for the PC version of Beat Saber.
+
+</p>
+</details> 
+
+<details><summary><strong>Where can i download BeatSaber+/Multiplayer+</strong></summary>
+<p>
+
+In bsplus-releases on Discord
+See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for more informations !
 
 </p>
 </details><br><br>  

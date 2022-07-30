@@ -56,4 +56,4 @@ Sur ce panneau, vous pouvez personnaliser le comportement de votre affichage de 
 
 
  Vous pouvez maintenant pleinement utiliser votre module !!
- [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)
