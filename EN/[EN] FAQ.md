@@ -1,6 +1,36 @@
 [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
 # **FAQ | [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-FAQ)**  
 ### FAQ of the BeatSaber+ mod !  
+#### BeatSaberPlus
+
+<details><summary><strong>Can I use a single module without importing all the others</strong></summary>
+<p>
+
+Yes you can but provided you include the BeatSaberPlus.dll file in your Plugin folder. All your modules need BeatSaberPlus.dll to work
+
+</p>
+</details>
+
+<details><summary><strong>Do I have to update all the dlls I have with each update?</strong></summary>
+<p>
+
+Yes, all your dlls that you have integrated with Beat Saber need to be updated  
+
+Note : With each update, HardCPP displays the compatible versions in the name of the zip file
+
+</p>
+</details>
+
+<details><summary><strong>Which version of BeatSaber is supported?</strong></summary>
+<p>
+
+The versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 of Beat Saber can be used with all modules
+
+</p>
+</details>
+
+
+
 #### MultiplayerPlus
 
 <details><summary><strong>Can i have both multiplayer mods installed, will they work together</strong></summary>
@@ -48,8 +78,8 @@ In **bsplus-releases** on Discord
 See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for more informations !
 
 </p>
-</details><br><br>  
-  
-  
+</details><br>
+Tout aide pour compléter cette page est la bienvenue. Veuillez contacter JBSAN3#3671 sur Discord pour ajouter des informations à cette page
+<br><br>
 
 [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
