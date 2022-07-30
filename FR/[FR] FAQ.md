@@ -1,6 +1,7 @@
 [Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)
 # **FAQ | [English version](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-FAQ)**
-### FAQ du mod BeatSaber+ !  
+### FAQ du mod BeatSaber+ !
+#### MultiplayerPlus
 
 <details><summary><strong>Puis-je avoir les deux mods multijoueurs installés, fonctionneront-ils ensemble</strong></summary>
 <p>
@@ -43,8 +44,8 @@ BS+ et MP+ ne sont disponibles que pour la version PC de Beat Saber.
 <details><summary><strong>Où puis-je télécharger BeatSaber+/Multiplayer+</strong></summary>
 <p>
 
-Dans **bsplus-releases** sur Discord
-See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for more informations !
+Dans **bsplus-releases** sur Discord  
+Voir [ici](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) pour plus d'informations !
 
 </p>
 </details><br><br>  
