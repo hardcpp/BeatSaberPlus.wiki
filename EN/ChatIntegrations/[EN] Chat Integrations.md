@@ -2,12 +2,126 @@
 
 # **1 - Events**
 
+### Chat Bits
+When someone spends bits your channel
 
-# **2 - Actions**
+### Chat commands
+Allow you to create chat commands and execute actions with them
 
+### Chat Follows
+When someone follows your channel
 
+### Channel points
+Allow you to create channel points rewards and fully configure them and bind some actions to them
 
-# **3 - Conditions**
+### Chat Raids
+When someone raids your channel
+
+### Chat Subscriptions
+When someone subscribe or subgifts
+
+### Dummy
+Is like a function. Dummy event that can get triggered by other events
+
+### Level ended
+When you exit a map
+
+### Level paused
+When you pause a map
+
+### Level resumed
+When you resume a map
+
+### Level started
+When you enter a map
+
+### Voice Attack Command
+Bing Voice Attack commands in BS+
+
+# **2 - Conditions**
+### Chat Request
+#####  - Queue Duration
+#####  - Queue Size
+#####  - Queue Status
+### Event
+#####  - Always Fail
+#####  - Disabled
+#####  - Enabled
+### GamePlay
+#####  - In Menu
+#####  - Playing Map
+### Misc
+#####  - Cooldown
+### OBS
+IMPORTANT : Require OBS websocket and mod setup
+#####  - Is connected
+#####  - Is in scene
+#####  - Is in studio mode
+#####  - Is not connected
+#####  - Is not in scene
+#####  - Is not in studio mode
+#####  - Is not recording
+#####  - Is not streaming
+#####  - Is recording
+#####  - Is streaming
+# **3 - Actions**
+### Camera2
+#####  - Switch to default scene
+#####  - Switch to scene
+#####  - Toogle Camera
+### Chat
+#####  - Send message
+#####  - Toogle Emote Only
+#####  - Toogle visibility
+### Emote Rain
+#####  - Custom Rain
+#####  - Emote Bomb Rain
+#####  - SubRain
+### Event
+#####  - Execute dummy
+#####  - Toogle
+### GamePlay
+#####  - Change Bomb Color
+#####  - Change Bomb Scale
+#####  - Change Debris
+#####  - Change Light Intensiity
+#####  - Change Music Volume
+#####  - Change Note Color
+#####  - Change Note Scale
+#####  - Pause
+#####  - Quit
+#####  - Restart
+#####  - Resume
+#####  - Spawn Bomb Pattern
+#####  - Spawn Squat Walls
+#####  - Toogle Hud
+### Misc
+#####  - Delay
+#####  - Play Sound
+#####  - Wait Menu Scene
+#####  - Wait Playing Scene
+### Note Tweaker
+#####  - Switch Profile
+### OBS
+IMPORTANT : Require OBS websocket and mod setup
+#####  - Rename Last Record
+#####  - Set Record Filename Format
+#####  - Start Recording
+#####  - Start Streaming
+#####  - Stop Recording
+#####  - Stop Streaming
+#####  - Switch Preview To Scene
+#####  - Switch To Scene
+#####  - Toogle Source
+#####  - Toogle Source Audio
+#####  - Toogle Studio Mode
+#####  - Transition
+### Song Chart Visualizer
+#####  - Toogle Visibility
+### Twitch
+#####  - Add Marler
+#####  - Create Clip
+
 
 
 # **4 - Configuring VoiceAttack**
@@ -53,3 +167,5 @@ In the middle of the screen you will see the details about the event you just cr
 
 ![](Pictures/ChatIntegrations/va_bs_a.png)
 ![](Pictures/ChatIntegrations/va_bs_b.png)
+
+# **5 - Configuring OBS Integration**
