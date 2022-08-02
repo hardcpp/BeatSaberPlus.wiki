@@ -3,12 +3,28 @@ todo...
 <br/>
 
 # **1 - Interface**
-![](Pictures/ChatRequest/interface.jpg)
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_MultiplayerPlus_Interface1" src="Pictures/MultiplayerPlus/interface1.jpg"  width="500px">
+</picture>
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_MultiplayerPlus_Interface2" src="Pictures/MultiplayerPlus/interface2.jpg"  width="500px">
+</picture>
 
 <br/>
 
 # **2 - General settings**
-![](Pictures/ChatRequest/settings_main.png)
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_MultiplayerPlus_SettingsLobby" src="Pictures/MultiplayerPlus/settingsLobby.jpg"  width="500px">
+</picture>
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_MultiplayerPlus_SettingsGameplay" src="Pictures/MultiplayerPlus/settingsGameplay.jpg"  width="500px">
+</picture>
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_MultiplayerPlus_SettingsAvatar" src="Pictures/MultiplayerPlus/settingsAvatar.jpg"  width="500px">
+</picture>
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_MultiplayerPlus_SettingsCommands" src="Pictures/MultiplayerPlus/settingsCommands.jpg"  width="500px">
+</picture>
 
 <br/>
 
