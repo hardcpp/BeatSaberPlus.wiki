@@ -54,7 +54,7 @@ In the format, you can specify variables.
 For example, you can set the format like this:
 
 ```json
-"RoomCodeFormat": Current room code %c,
+"RoomCodeFormat": "Current room code %c",
 ```
 
 and the text file will look like this:
