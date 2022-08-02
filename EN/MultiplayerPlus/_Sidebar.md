@@ -1,0 +1,6 @@
+1. [Interface](#1---interface)
+2. [General settings](#2---general-options)
+3. [Chat commands](#2---general-options)
+4. [OBS integration (Room code)](#2---general-options)
+5. [OBS integration (Leaderboard overlay)](#2---general-options)
+6. [Websocket protocol](#2---general-options)

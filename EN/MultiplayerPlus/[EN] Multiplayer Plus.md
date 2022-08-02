@@ -1,0 +1,203 @@
+todo...
+
+<br/>
+
+# **1 - Interface**
+![](Pictures/ChatRequest/interface.jpg)
+
+<br/>
+
+# **2 - General settings**
+![](Pictures/ChatRequest/settings_main.png)
+
+<br/>
+
+# **3 - Chat commands**
+## User commands
+
+### !room
+`Example: !room`
+
+Will display in your chat the current room Code.
+
+<br/>
+
+# **4 - OBS integration (Room code)**
+1. In OBS, add a Text (GDI+) source.
+2. In the properties of that new source, enable "Read from file" and select the file at this location:
+```
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus/MultiplayerPlus/RoomCode.txt
+```
+3. Edit the visual properties to get a look you like.
+
+<br/>
+
+**Configuring the content of the text file**
+
+Find the BeatSaberPlus.ini file in your UserData folder in your BeatSaber installation.
+```
+<Your-BeatSaber-Installation-Path>/UserData/BeatSaberPlus/MultiplayerPlus/Config.json
+```
+
+In that file, there are one line you can edit:
+
+Property | Description | Example
+------------ | ------------- | -------------
+RoomCodeFormat | Formatting of message | Current room code %c
+
+In the format, you can specify variables.
+
+| Variables | Description | Example |
+|---|---|---|
+| %c | Code of the room | GUV87 |
+
+For example, you can set the format like this:
+
+```json
+"RoomCodeFormat": Current room code %c,
+```
+
+and the text file will look like this:
+
+```
+Current room code GUV87
+```
+
+<br/>
+
+# **5 - OBS integration (Leaderboard overlay)**
+
+1. In OBS, add a WebBrowser source.
+2. todo...
+
+<br/>
+
+# **6 - Websocket protocol**
+
+**Endpoint**
+
+The websocket server will start listenning when the game start on
+```
+ws://localhost:2948/socket
+```
+
+**Handshake**
+
+When a client connect, he will receive an handshake packet with the following informations
+```json
+{
+   "_type":"handshake",
+   "ProtocolVersion":1,
+   "GameVersion":"1.24.0",
+   "LocalUserName":"HardCPP",
+   "LocalUserID":"76561198025265829"
+}
+```
+
+| Name | Description
+|---|---|
+| _type | Message type |
+| ProtocolVersion | Protocol version of the overlay system |
+| GameVersion | Current version of the game |
+| LocalUserName | Current user name |
+| LocalUserID | Current user ID (Steam/Occulus) |
+
+<br/>
+
+**RoomJoined**
+```json
+{
+   "_type":"event",
+   "_event":"RoomJoined"
+}
+```
+| Name | Description
+|---|---|
+| _type | Message type |
+| _event | Event type |
+
+<br/>
+
+**RoomLeaved**
+```json
+{
+   "_type":"event",
+   "_event":"RoomLeaved"
+}
+```
+| Name | Description
+|---|---|
+| _type | Message type |
+| _event | Event type |
+
+<br/>
+
+**PlayerJoined**
+```json
+{
+   "_type":"event",
+   "_event":"PlayerJoined",
+   "PlayerJoined":{
+      "LUID":1,
+      "UserID":"76561198025265829",
+      "UserName":"HardCPP"
+   }
+}
+```
+| Name | Description
+|---|---|
+| _type | Message type |
+| _event | Event type |
+| PlayerJoined.LUID | Server session ID for the player who joined |
+| PlayerJoined.UserID | User ID (Steam/Occulus) of the player who joined |
+| PlayerJoined.UserName | User name of the player who joined |
+
+<br/>
+
+**PlayerLeaved**
+```json
+{
+   "_type":"event",
+   "_event":"PlayerLeaved",
+   "PlayerLeaved":{
+      "LUID":1
+   }
+}
+```
+| Name | Description
+|---|---|
+| _type | Message type |
+| _event | Event type |
+| PlayerLeaved.LUID | Server session ID for the player who leaved |
+
+<br/>
+
+**Score**
+```json
+{
+   "_type":"event",
+   "_event":"Score",
+   "Score":{
+      "LUID":0,
+      "Score":0,
+      "Accuracy":0.0,
+      "Combo":0,
+      "MissCount":36,
+      "Failed":true,
+      "Deleted":false
+   }
+}
+```
+| Name | Description
+|---|---|
+| _type | Message type |
+| _event | Event type |
+| Score.LUID | Server session ID for the player |
+| Score.Score | Current score|
+| Score.Accuracy | Current multiplied accuracy |
+| Score.Combo | Current combo |
+| Score.MissCount | Miss & bad cut count for the player |
+| Score.Failed | Did the player failed the map? |
+| Score.Deleted | Did the player quitted the map? |
+
+<br/>
