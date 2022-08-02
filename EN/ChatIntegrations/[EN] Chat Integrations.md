@@ -169,3 +169,5 @@ In the middle of the screen you will see the details about the event you just cr
 ![](Pictures/ChatIntegrations/va_bs_b.png)
 
 # **5 - Configuring OBS Integration**
+OBS features are totally integrated into the ChatIntegration module. You doesn't have to install another modules/mods but you enable to configure it if you are in a different port or if you entered a password into your Websocket server.
+<!-- description - dependences - install - config - notes -->
