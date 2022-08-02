@@ -178,10 +178,10 @@ When a client connect, he will receive an handshake packet with the following in
    "_type":"event",
    "_event":"Score",
    "Score":{
-      "LUID":0,
-      "Score":0,
-      "Accuracy":0.0,
-      "Combo":0,
+      "LUID":1,
+      "Score":42,
+      "Accuracy":0.9565,
+      "Combo":17,
       "MissCount":36,
       "Failed":true,
       "Deleted":false
