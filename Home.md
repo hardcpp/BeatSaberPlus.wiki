@@ -104,7 +104,7 @@ Before install the BeatSaberPlus mod, you must have the cores and libs dependenc
  - Note Tweaker
  - Song Chart Visualizer
 
-**Dependences**  
+**Dependencies**  
 	 - SongCore [https://github.com/Kylemc1413/SongCore](https://github.com/Kylemc1413/SongCore)  
 	 - BeatSaberMarkupLanguage [https://github.com/monkeymanboy/BeatSaberMarkupLanguage](https://github.com/monkeymanboy/BeatSaberMarkupLanguage)  
 **Licenses**

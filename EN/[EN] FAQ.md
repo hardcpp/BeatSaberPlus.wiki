@@ -48,6 +48,42 @@ See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for
 
 
 
+#### Chat
+
+<details><summary><strong>Can i have Youtube features without Patreon / How can I have Youtube features into the chat</strong></summary>
+<p>
+
+Youtube features can only usable with the patreon only. The youtube integration require a server and Hard hosted Multiplayer and Chat integration servers.<br>
+
+##### Youtube features  
+
+  **Working features:**
+  Chat messages  
+  Message moderation  
+  Basic badges: Moderator, Broadcaster, Member  
+  7TV BBTV FFZ global emotes  
+  7TV channel emotes  
+  Online / Offline status + viewer count  
+  ChatRequest  
+  ChatIntegrations   
+
+  **Not working / Limitations:**
+  Your Youtube live need to be public  
+  It can take up to 30 seconds to detect your live  
+  Youtube emojis not supported yet  
+
+**How to**
+1. Get your patreon [here](https://www.patreon.com/BeatSaberPlus). T1 to T3 supporters enable to use Youtube Integration, [Chat Integration Actions](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Integrations-Actions) and [Multiplayer+](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Multiplayer-Plus) (features with patreon only)  
+2. Link your Discord account with Patreon into [Setting -> Connected apps](https://www.patreon.com/settings/apps). If it's linked, you can now see other channels in the Discord server.  
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="/Pictures/FAQ/Discord_with_Patreon_support.png"  width="175px">
+</picture>  See the <strong>Patreon-info-rewards</strong> to see how to enable features for your game. <strong>patreon-release</strong> can give you the patreon mods like <a href="https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Integrations-Actions">Chat Integration Actions</a>
+
+</p>
+</details>
+
+
+
 #### MultiplayerPlus
 
 <details><summary><strong>Can i have both multiplayer mods installed, will they work together</strong></summary>
@@ -73,7 +109,7 @@ No, The two mods use two seperate servers/services. at this time you would need 
 
 When you enable Multiplayer+ module, you can setup then in BeatSaberPlus -> Multiplayer+. To use the Multiplayer+ mod, don't use the **Online** button but use the **Multiplayer+** button on the left panel !
 <picture style="display:flex;">
-  <img alt="BeatSaberPlus_Twitch_Chat_Center" src="Pictures/FAQ/Accessing_MultiplayerPlus_mod_panel.png"  width="500px">
+  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/FAQ/Accessing_MultiplayerPlus_mod_panel.png"  width="500px">
 </picture>  
 
 
