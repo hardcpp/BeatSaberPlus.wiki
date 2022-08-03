@@ -40,87 +40,87 @@ Bing Voice Attack commands in BS+
 
 # **2 - Conditions**
 ### Chat Request
-#####  - Queue Duration
-#####  - Queue Size
-#####  - Queue Status
+ - Queue Duration
+ - Queue Size
+ - Queue Status
 ### Event
-#####  - Always Fail
-#####  - Disabled
-#####  - Enabled
+ - Always Fail
+ - Disabled
+ - Enabled
 ### GamePlay
-#####  - In Menu
-#####  - Playing Map
+ - In Menu
+ - Playing Map
 ### Misc
-#####  - Cooldown
+ - Cooldown
 ### OBS
 IMPORTANT : Require OBS websocket and mod setup
-#####  - Is connected
-#####  - Is in scene
-#####  - Is in studio mode
-#####  - Is not connected
-#####  - Is not in scene
-#####  - Is not in studio mode
-#####  - Is not recording
-#####  - Is not streaming
-#####  - Is recording
-#####  - Is streaming
+ - Is connected
+ - Is in scene
+ - Is in studio mode
+ - Is not connected
+ - Is not in scene
+ - Is not in studio mode
+ - Is not recording
+ - Is not streaming
+ - Is recording
+ - Is streaming
 # **3 - Actions**
 ### Camera2
-#####  - Switch to default scene
-#####  - Switch to scene
-#####  - Toogle Camera
+ - Switch to default scene
+ - Switch to scene
+ - Toogle Camera
 ### Chat
-#####  - Send message
-#####  - Toogle Emote Only
-#####  - Toogle visibility
+ - Send message
+ - Toogle Emote Only
+ - Toogle visibility
 ### Emote Rain
-#####  - Custom Rain
-#####  - Emote Bomb Rain
-#####  - SubRain
+ - Custom Rain
+ - Emote Bomb Rain
+ - SubRain
 ### Event
-#####  - Execute dummy
-#####  - Toogle
+ - Execute dummy
+ - Toogle
 ### GamePlay
-#####  - Change Bomb Color
-#####  - Change Bomb Scale
-#####  - Change Debris
-#####  - Change Light Intensiity
-#####  - Change Music Volume
-#####  - Change Note Color
-#####  - Change Note Scale
-#####  - Pause
-#####  - Quit
-#####  - Restart
-#####  - Resume
-#####  - Spawn Bomb Pattern
-#####  - Spawn Squat Walls
-#####  - Toogle Hud
+ - Change Bomb Color
+ - Change Bomb Scale
+ - Change Debris
+ - Change Light Intensiity
+ - Change Music Volume
+ - Change Note Color
+ - Change Note Scale
+ - Pause
+ - Quit
+ - Restart
+ - Resume
+ - Spawn Bomb Pattern
+ - Spawn Squat Walls
+ - Toogle Hud
 ### Misc
-#####  - Delay
-#####  - Play Sound
-#####  - Wait Menu Scene
-#####  - Wait Playing Scene
+ - Delay
+ - Play Sound
+ - Wait Menu Scene
+ - Wait Playing Scene
 ### Note Tweaker
-#####  - Switch Profile
+ - Switch Profile
 ### OBS
 IMPORTANT : Require OBS websocket and mod setup
-#####  - Rename Last Record
-#####  - Set Record Filename Format
-#####  - Start Recording
-#####  - Start Streaming
-#####  - Stop Recording
-#####  - Stop Streaming
-#####  - Switch Preview To Scene
-#####  - Switch To Scene
-#####  - Toogle Source
-#####  - Toogle Source Audio
-#####  - Toogle Studio Mode
-#####  - Transition
+ - Rename Last Record
+ - Set Record Filename Format
+ - Start Recording
+ - Start Streaming
+ - Stop Recording
+ - Stop Streaming
+ - Switch Preview To Scene
+ - Switch To Scene
+ - Toogle Source
+ - Toogle Source Audio
+ - Toogle Studio Mode
+ - Transition
 ### Song Chart Visualizer
-#####  - Toogle Visibility
+ - Toogle Visibility
 ### Twitch
-#####  - Add Marler
-#####  - Create Clip
+ - Add Marler
+ - Create Clip
 
 
 
@@ -170,4 +170,6 @@ In the middle of the screen you will see the details about the event you just cr
 
 # **5 - Configuring OBS Integration**
 OBS features are totally integrated into the ChatIntegration module. You doesn't have to install another modules/mods but you enable to configure it if you are in a different port or if you entered a password into your Websocket server.
+
+Different features are wrote on the top. You can do some actions with OBS studio. 
 <!-- description - dependences - install - config - notes -->

@@ -61,7 +61,7 @@ Property | Description | Example
 ------------ | ------------- | -------------
 RoomCodeFormat | Formatting of message | Current room code %c
 
-In the format, you can specify variables.
+Dans le format, vous pouvez spécifier des variables.
 
 | Variables | Description | Example |
 |---|---|---|
@@ -99,7 +99,7 @@ ws://localhost:2948/socket
 
 **Handshake**
 
-Quand un client se connecte, il reçoit un paquet handshake avec les informations suivants
+Quand un client se connecte, il reçoit un paquet handshake avec les informations suivantes
 ```json
 {
    "_type":"handshake",
