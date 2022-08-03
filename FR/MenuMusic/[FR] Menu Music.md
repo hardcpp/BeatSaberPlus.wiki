@@ -1,3 +1,5 @@
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)
+
 Ce module vous permet de remplacer le bruit ambiant du menu par de la musique depuis vos custom songs ou depuis un dossier **CustomMenuSongs**.
 
 Cette fonctionnalité vient avec une mini-interface de lecture (Capture d'écran ci-dessous) optionnelle vous permettant de contrôler la musique.
@@ -48,3 +50,5 @@ Si aucune musique n'est présente dans **CustomMenuSongs**, les musiques des cus
 
 ## **Playback volume**
 Volume de lecture de la musique entre 0 % et 100 % avec un pas de 5 %.
+
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)

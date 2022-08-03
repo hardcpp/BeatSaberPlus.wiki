@@ -1,3 +1,5 @@
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)
+
 Le module Chat Request permet aux spectateurs de request des maps au streamer directement dans son chat Twitch. Quand une request est effectuée, elle est ajoutée à la file d’attente. Le streamer n’a donc plus qu’à ouvrir la file d’attente et cliquer directement sur la request pour télécharger et jouer la map.
 
 # **1 - Interface**
@@ -171,3 +173,5 @@ et le fichier texte ressemblera à ceci:
 2 - [25f] DM DOKURO – Reality Check Through The Skull | Rickput demandé par ThisPersonShouldBeBanned
 3 - [129bf] Mope Mope | waika demandé par TrollChatViewer
 ```
+
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)

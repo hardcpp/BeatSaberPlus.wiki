@@ -1,3 +1,5 @@
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
+
 This module enables you to replace ambient noise with music from your custom songs or **CustomMenuSongs** folder.
 
 This feature comes with a small optional interface (See screenshot below) that enables you to control the music.
@@ -48,3 +50,5 @@ If the **CustomMenuSongs** folder is empty, songs from custom songs will be load
 
 ## **Playback volume**
 Playback volume ranged from 0% to 100%, with a 5% step.
+
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)

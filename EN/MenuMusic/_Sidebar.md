@@ -9,3 +9,5 @@
     * [Loop current song](#loop-current-song)
     * [Only play music in CustomMenuSongs folder](#only-play-music-in-custommenusongs-folder)
     * [Playback volume](#playback-volume)
+
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)

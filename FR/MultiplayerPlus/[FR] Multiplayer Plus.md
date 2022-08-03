@@ -1,3 +1,5 @@
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)
+
 todo...
 
 <br/>
@@ -217,3 +219,5 @@ Quand un client se connecte, il reçoit un paquet handshake avec les information
 | Score.Deleted | Did the player quitted the map? |
 
 <br/>
+
+[Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)

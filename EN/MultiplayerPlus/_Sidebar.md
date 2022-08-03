@@ -4,3 +4,5 @@
 4. [OBS integration (Room code)](#4---obs-integration-room-code)
 5. [OBS integration (Leaderboard overlay)](#5---obs-integration-leaderboard-overlay)
 6. [Websocket protocol](#6---websocket-protocol)
+
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)

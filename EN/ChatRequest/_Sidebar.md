@@ -4,3 +4,5 @@
 4. [Chat commands](#4---chat-commands)
 5. [Database file](#5---database-file)
 6. [OBS integration](#6---obs-integration)
+
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)

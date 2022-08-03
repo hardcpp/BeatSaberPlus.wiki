@@ -1,3 +1,5 @@
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
+
 The Chat Request module enables viewers to request maps to the streamer in their Twitch chat. When a request is carried out, it is added to the request queue. The streamer only has to open the waiting queue and click on the song to download it and play the map.
 
 # **1 - Interface**
@@ -215,3 +217,6 @@ and the text file will look like this:
 2 - [25f] DM DOKURO – Reality Check Through The Skull | Rickput requested by ThisPersonShouldBeBanned
 3 - [129bf] Mope Mope | waika requested by TrollChatViewer
 ```
+
+
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
