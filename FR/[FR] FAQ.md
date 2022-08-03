@@ -67,12 +67,12 @@ Les fonctionnalités de Youtube sont uniquement utilisables avec le Patreon. L'i
   ChatRequest  
   ChatIntegrations   
 
-  **Not working / Limitations:**  
+  **Non fonctionnel / Les limitations:**  
   Votre diffusion Youtube doit être en publique  
   Cela peut aller jusqu'à 30 secondes pour détecter votre diffusion  
   Les émojis de Youtube ne sont pas supportés  
 
-**How to**
+**Comment faire**
 1. Obtenez votre Patreon [ici](https://www.patreon.com/BeatSaberPlus). Les supporters de T1 à T3 permet d'utiliser Youtube Integration, [Chat Integration Actions](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Integrations-Actions) et [Multiplayer+](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Multiplayer-Plus) (features with patreon only)  
 2. Connectez votre compte Discord à votre Patreon dans [Setting -> Connected apps](https://www.patreon.com/settings/apps). S'il est lié, vous devriez donc voir d'autres salons dans le serveur Discord.  
 <picture style="display:flex;">
