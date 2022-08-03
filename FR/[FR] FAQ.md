@@ -48,6 +48,42 @@ Voir [ici](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) pou
 
 
 
+#### Chat
+
+<details><summary><strong>Puis-je avoir les fonctionnalités de Youtube sans le Patreon / Comment puis-je avoir les fonctionnalités de Youtube dans mon chat</strong></summary>
+<p>
+
+Les fonctionnalités de Youtube sont uniquement utilisables avec le Patreon. L'intégration de Youtube requiet un serveur et Hard héberge actuellement le serveur du Multijoueur, le serveur Youtube ainsi que les fonctionnalités du BeatSaberPlus.<br>
+
+**Fonctionnalités de Youtube**  
+
+  **Working features:**  
+  Les messages du chat  
+  La modération des messages  
+  Badges basiques: Moderator, Broadcaster, Member  
+  7TV BBTV FFZ global emotes  
+  7TV channel emotes  
+  Statut Hors ligne/En ligne + le nombre de viewers  
+  ChatRequest  
+  ChatIntegrations   
+
+  **Not working / Limitations:**  
+  Votre diffusion Youtube doit être en publique  
+  Cela peut aller jusqu'à 30 secondes pour détecter votre diffusion  
+  Les émojis de Youtube ne sont pas supportés  
+
+**How to**
+1. Obtenez votre Patreon [ici](https://www.patreon.com/BeatSaberPlus). Les supporters de T1 à T3 permet d'utiliser Youtube Integration, [Chat Integration Actions](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Integrations-Actions) et [Multiplayer+](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Multiplayer-Plus) (features with patreon only)  
+2. Connectez votre compte Discord à votre Patreon dans [Setting -> Connected apps](https://www.patreon.com/settings/apps). S'il est lié, vous devriez donc voir d'autres salons dans le serveur Discord.  
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_Discord_with_Patreon_support" src="Pictures/FAQ/Discord_with_Patreon_support.png"  width="175px">
+</picture>  Voyez le salon <strong>Patreon-info-rewards</strong> pour obtenir de l'ide sur comment activer les fonctionnalités dans votre jeu. <strong>patreon-release</strong> peut vous donner les mods réservés au Patreon comme le <a href="https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Integrations-Actions">Chat Integration Actions</a>
+
+</p>
+</details>
+
+
+
 #### MultiplayerPlus
 
 <details><summary><strong>Puis-je avoir les deux mods multijoueurs installés, fonctionneront-ils ensemble</strong></summary>

@@ -53,7 +53,7 @@ See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for
 <details><summary><strong>Can i have Youtube features without Patreon / How can I have Youtube features into the chat</strong></summary>
 <p>
 
-Youtube features can only usable with the patreon only. The youtube integration require a server and Hard hosted Multiplayer and Chat integration servers.<br>
+Youtube features can only usable with the patreon only. The youtube integration require a server and Hard hosted Multiplayer, Chat integration servers and BeatSaberPlus features.<br>
 
 **Youtube features**  
 
@@ -76,7 +76,7 @@ Youtube features can only usable with the patreon only. The youtube integration 
 1. Get your patreon [here](https://www.patreon.com/BeatSaberPlus). T1 to T3 supporters enable to use Youtube Integration, [Chat Integration Actions](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Integrations-Actions) and [Multiplayer+](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Multiplayer-Plus) (features with patreon only)  
 2. Link your Discord account with Patreon into [Setting -> Connected apps](https://www.patreon.com/settings/apps). If it's linked, you can now see other channels in the Discord server.  
 <picture style="display:flex;">
-  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/FAQ/Discord_with_Patreon_support.png"  width="175px">
+  <img alt="BeatSaberPlus_Discord_with_Patreon_support" src="Pictures/FAQ/Discord_with_Patreon_support.png"  width="175px">
 </picture>  See the <strong>Patreon-info-rewards</strong> to see how to enable features for your game. <strong>patreon-release</strong> can give you the patreon mods like <a href="https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Integrations-Actions">Chat Integration Actions</a>
 
 </p>
