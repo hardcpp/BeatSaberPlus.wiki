@@ -1,6 +1,6 @@
+ [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
 
-
-# **1 - Events**
+# 1 - Events
 
 ### Chat Bits
 When someone spends bits your channel
@@ -38,7 +38,7 @@ When you enter a map
 ### Voice Attack Command
 Bing Voice Attack commands in BS+
 
-# **2 - Conditions**
+# 2 - Conditions
 ### Chat Request
  - Queue Duration
  - Queue Size
@@ -64,7 +64,7 @@ IMPORTANT : Require OBS websocket and mod setup
  - Is not streaming
  - Is recording
  - Is streaming
-# **3 - Actions**
+# 3 - Actions
 ### Camera2
  - Switch to default scene
  - Switch to scene
@@ -124,7 +124,7 @@ IMPORTANT : Require OBS websocket and mod setup
 
 
 
-# **4 - Configuring VoiceAttack**
+# 4 - Configuring VoiceAttack
 
 ## Install & Configure VoiceAttack
 
@@ -168,8 +168,11 @@ In the middle of the screen you will see the details about the event you just cr
 ![](Pictures/ChatIntegrations/va_bs_a.png)
 ![](Pictures/ChatIntegrations/va_bs_b.png)
 
-# **5 - Configuring OBS Integration**
+# 5 - Configuring OBS Integration
 OBS features are totally integrated into the ChatIntegration module. You doesn't have to install another modules/mods but you enable to configure it if you are in a different port or if you entered a password into your Websocket server.
 
 Different features are wrote on the top. You can do some actions with OBS studio. 
+
 <!-- description - dependences - install - config - notes -->
+
+ [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
