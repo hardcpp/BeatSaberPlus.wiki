@@ -55,9 +55,9 @@ See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for
 
 Youtube features can only usable with the patreon only. The youtube integration require a server and Hard hosted Multiplayer and Chat integration servers.<br>
 
-##### Youtube features  
+**Youtube features**  
 
-  **Working features:**
+  **Working features:**  
   Chat messages  
   Message moderation  
   Basic badges: Moderator, Broadcaster, Member  
@@ -67,7 +67,7 @@ Youtube features can only usable with the patreon only. The youtube integration 
   ChatRequest  
   ChatIntegrations   
 
-  **Not working / Limitations:**
+  **Not working / Limitations:**  
   Your Youtube live need to be public  
   It can take up to 30 seconds to detect your live  
   Youtube emojis not supported yet  
