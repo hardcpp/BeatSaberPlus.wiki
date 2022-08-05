@@ -121,6 +121,8 @@ When a client connect, he will receive an handshake packet with the following in
 | LocalUserID | Current user ID (Steam/Occulus) |
 
 <br/>
+<hr/>
+<br/>
 
 **RoomJoined**
 ```json
@@ -135,6 +137,8 @@ When a client connect, he will receive an handshake packet with the following in
 | _event | Event type |
 
 <br/>
+<hr/>
+<br/>
 
 **RoomLeaved**
 ```json
@@ -148,6 +152,37 @@ When a client connect, he will receive an handshake packet with the following in
 | _type | Message type |
 | _event | Event type |
 
+<br/>
+<hr/>
+<br/>
+
+**RoomState**
+```json
+{
+   "_type":"event",
+   "_event":"RoomState",
+   "RoomState":"SelectingSong"
+}
+```
+| Name | Description
+|---|---|
+| _type | Message type |
+| _event | Event type |
+| RoomState | State of the room |
+
+<br/>
+
+Enum RoomState:
+| Name | Description
+|---|---|
+| None | Default null state |
+| SelectingSong | Players are in the lobby to select a song |
+| WarmingUp | Players are downloading & loading the map |
+| Playing | At least one player is still playing |
+| Results | Lobby is in the Results mode  |
+
+<br/>
+<hr/>
 <br/>
 
 **PlayerJoined**
@@ -171,6 +206,8 @@ When a client connect, he will receive an handshake packet with the following in
 | PlayerJoined.UserName | User name of the player who joined |
 
 <br/>
+<hr/>
+<br/>
 
 **PlayerLeaved**
 ```json
@@ -188,6 +225,8 @@ When a client connect, he will receive an handshake packet with the following in
 | _event | Event type |
 | PlayerLeaved.LUID | Server session ID for the player who leaved |
 
+<br/>
+<hr/>
 <br/>
 
 **Score**
@@ -218,6 +257,8 @@ When a client connect, he will receive an handshake packet with the following in
 | Score.Failed | Did the player failed the map? |
 | Score.Deleted | Did the player quitted the map? |
 
+<br/>
+<hr/>
 <br/>
 
 [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
