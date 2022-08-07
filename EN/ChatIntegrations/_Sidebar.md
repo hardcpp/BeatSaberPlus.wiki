@@ -1,6 +1,9 @@
-1. [Events](#1---Events)
-2. [Conditions](#2---Conditions)
-3. [Actions](#3---Actions)
+1. [General](#1---General)
+2. [Settings](#2---Settings)
+3. [List of events](#3---List-of-events)
+    - [Events](#events)
+    - [Conditions](#Conditions)
+    - [Actions](#Actions)
 4. [Configuring VoiceAttack](#4---Configuring-VoiceAttack)
 5. [Configuring OBS Integration](#5---Configuring-OBS-Integration)
 

@@ -1,10 +1,13 @@
  [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
 
-# General
+# 1 - General
 Todo...
 
-# Settings
-## 1 - Events
+# 2 - Settings
+Todo...
+
+# 3 - List of events
+## Events
 
 #### Chat Bits
 When someone spends bits your channel
@@ -44,7 +47,7 @@ When you enter a map
 #### Voice Attack Command
 Bing Voice Attack commands in BS+
 
-## 2 - Conditions
+## Conditions
 #### Chat Request
  - Queue Duration
  - Queue Size
@@ -70,7 +73,7 @@ IMPORTANT : Require OBS websocket and mod setup
  - Is not streaming
  - Is recording
  - Is streaming
-## 3 - Actions
+## Actions
 #### Camera2
  - Switch to default scene
  - Switch to scene
@@ -185,12 +188,12 @@ Not available with StreamlabsOBS
 1. Download the latest version of the Websocket on Github [here](https://github.com/obsproject/obs-websocket/releases). Version 5 is uncompatible with BS+. Please download the version 4  
 Select your file correspond of your computer os. For Windows, you can use **...Windows-installer.exe** to install the plugin automatically. You can also download the zip file if you want do it manually
 2. Execute this file and you able to have this window  <picture style="display:flex;">
-  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="/Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Install.png"  width="400px">
+  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Install.png"  width="400px">
 </picture>  Install it and when it done, you can close it  
 
 3. Open OBS Studio. In your first run of OBS with the Websocket, it's automatically setup. To see the Websocket settings, go to **Tools -> obs-websocket Settings**
 <picture style="display:flex;">
-  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="/Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Setup.png"  width="400px">
+  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Setup.png"  width="400px">
 </picture>
 
 ### **How to setup OBS Websocket**
