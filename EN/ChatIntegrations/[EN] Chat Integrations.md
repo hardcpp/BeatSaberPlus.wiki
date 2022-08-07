@@ -191,10 +191,7 @@ Select your file correspond of your computer os. For Windows, you can use **...W
   <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Install.png"  width="400px">
 </picture>  Install it and when it done, you can close it  
 
-3. Open OBS Studio. In your first run of OBS with the Websocket, it's automatically setup. To see the Websocket settings, go to **Tools -> obs-websocket Settings**
-<picture style="display:flex;">
-  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Setup.png"  width="400px">
-</picture>
+3. Open OBS Studio. In your first run of OBS with the Websocket, it's automatically setup. To see the Websocket settings, go to **Tools -> Websockets Server Settings (4.x Compat)**
 
 ### **How to setup OBS Websocket**
 to do...
