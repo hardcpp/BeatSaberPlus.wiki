@@ -84,6 +84,29 @@ Les fonctionnalités de Youtube sont uniquement utilisables avec le Patreon. L'i
 
 
 
+#### ChatIntegrations
+
+<details><summary><strong>Puis-je utiliser SpawnSquatWalls et SpawnBombPatterns quand je joue des maps Noodle ?</strong></summary>
+<p>
+
+Non, vous ne pouvez pas utiliser ces changements de gameplay avec les maps Noodle. Les points de chaines sont remboursés automatiquement en cas d'échec (Auto fullfill/Refund doit être activé)
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/FAQ/BeatSaberPlus_ChatIntegrations_Auto_fill-refund.png" style="border-radius:10px;" width="150px">
+</picture>  
+
+</p>
+</details>
+
+<details><summary><strong>Quelle version du Websocket puis-je utiliser ?</strong></summary>
+<p>
+
+Uniquement la version 4 du Websocket est compatible avec le ChatIntegration. La versions 5 est incompatible
+
+</p>
+</details>
+
+
+
 #### MultiplayerPlus
 
 <details><summary><strong>Puis-je avoir les deux mods multijoueurs installés, fonctionneront-ils ensemble</strong></summary>
@@ -129,6 +152,22 @@ BS+ et MP+ ne sont disponibles que pour la version PC de Beat Saber.
 
 Dans **bsplus-releases** sur Discord  
 Voir [ici](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) pour plus d'informations !
+
+</p>
+</details>
+
+<details><summary><strong>Les maps wip sont-ils autorisés sur le Multiplayer+?</strong></summary>
+<p>
+
+Les maps wip ne sont pas autorisés parceque le module Multiplayer+ doit avoir la map sélectionnée sur le serveur de BeatSaver pour que tous les joueurs puissent télécharger la map.
+
+<strong>Comment faire :</strong>
+Vous pouvez quand même donner le dossier de la map pour tous les joueurs qui sera donc à mettre dans <strong>< Votre dossier de jeu >/Beat Saber_Data/CustomLevels</strong>
+Tous les joueurs doivent avoir le dossier de la musique parce que le téléchargement de joueur à joueurs n'est pas possible
+Après qu'un joueur ait ajouté la map dans son dossier CustomLevels, en gardant le jeu ouvert, appuyez sur la touche R pour rafraichir la liste des maps
+
+Explain : Wip maps are not allowed beacause, it was not in Beat Saver and some wip maps can had some issue. But if you want really play wip maps, you can put the song folder into the CustomLevels folder to play it.
+When a player don't have a song, he can't play it and he stuck in the Menu
 
 </p>
 </details><br>

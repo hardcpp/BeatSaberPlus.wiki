@@ -42,7 +42,7 @@ Va afficher le code de la room actuelle
 
 # **4 - OBS integration (Room code)**
 1. Dans OBS, ajouter une source Text (GDI+).
-2. Dans les propriétés de la nouvelle source, actievr "Read from file" et sélectionne rle fichier dans ce repertoire:
+2. Dans les propriétés de la nouvelle source, actievr "Lire à partir d'un fichier" et sélectionne rle fichier dans ce repertoire:
 ```
 <Votre-Installation-De-Beat-Saber>/UserData/BeatSaberPlus/MultiplayerPlus/RoomCode.txt
 ```
@@ -59,13 +59,13 @@ Trouver le fichier BeatSaberPlus.ini dans votre dossier UserData dans votre inst
 
 Dans ce fichier, il y a une ligne que vous pouvez éditer:
 
-Property | Description | Example
+Propriété | Description | Exemple
 ------------ | ------------- | -------------
 RoomCodeFormat | Formatting of message | Current room code %c
 
 Dans le format, vous pouvez spécifier des variables.
 
-| Variables | Description | Example |
+| Variables | Description | Exemple |
 |---|---|---|
 | %c | Code of the room | GUV87 |
 
@@ -112,14 +112,16 @@ Quand un client se connecte, il reçoit un paquet handshake avec les information
 }
 ```
 
-| Name | Description
+| Nom | Description
 |---|---|
-| _type | Message type |
-| ProtocolVersion | Protocol version of the overlay system |
-| GameVersion | Current version of the game |
-| LocalUserName | Current user name |
-| LocalUserID | Current user ID (Steam/Occulus) |
+| _type | Le type de message |
+| ProtocolVersion | La version du protocole du système d'overlay |
+| GameVersion | La version actuelle du jeu |
+| LocalUserName | Le nom d'utilisateur actuel |
+| LocalUserID | ID d'utilisateur actuel (Steam/Occulus) |
 
+<br/>
+<hr/>
 <br/>
 
 **RoomJoined**
@@ -129,11 +131,13 @@ Quand un client se connecte, il reçoit un paquet handshake avec les information
    "_event":"RoomJoined"
 }
 ```
-| Name | Description
+| Nom | Description
 |---|---|
-| _type | Message type |
-| _event | Event type |
+| _type | Le type de message |
+| _event | Le type d'event |
 
+<br/>
+<hr/>
 <br/>
 
 **RoomLeaved**
@@ -143,11 +147,42 @@ Quand un client se connecte, il reçoit un paquet handshake avec les information
    "_event":"RoomLeaved"
 }
 ```
+| Nom | Description
+|---|---|
+| _type | Le type de message |
+| _event |  Le type d'event  |
+
+<br/>
+<hr/>
+<br/>
+
+**RoomState**
+```json
+{
+   "_type":"event",
+   "_event":"RoomState",
+   "RoomState":"SelectingSong"
+}
+```
 | Name | Description
 |---|---|
-| _type | Message type |
-| _event | Event type |
+| _type | Le type de message |
+| _event | Le type d'event |
+| RoomState | Statut de la room |
 
+<br/>
+
+Enum RoomState:
+| Name | Description
+|---|---|
+| None | Statut null par défaut |
+| SelectingSong | Joueurs étant dans le lobby pour sélectionner une musique |
+| WarmingUp | Joueurs en téléchargement ou en chargement de map |
+| Playing | Au moins un joueur joue encore |
+| Results | Le lobby est en mode résultats  |
+
+<br/>
+<hr/>
 <br/>
 
 **PlayerJoined**
@@ -162,14 +197,16 @@ Quand un client se connecte, il reçoit un paquet handshake avec les information
    }
 }
 ```
-| Name | Description
+| Nom | Description
 |---|---|
-| _type | Message type |
-| _event | Event type |
-| PlayerJoined.LUID | Server session ID for the player who joined |
-| PlayerJoined.UserID | User ID (Steam/Occulus) of the player who joined |
-| PlayerJoined.UserName | User name of the player who joined |
+| _type | Le type de message |
+| _event |  Le type d'event  |
+| PlayerJoined.LUID | ID de session server pour le joueur qui a rejoint |
+| PlayerJoined.UserID | ID d'utilisateur (Steam/Occulus) du joueur qui a rejoint |
+| PlayerJoined.UserName | Le nom d'utilisateur du joueur qui a rejoint |
 
+<br/>
+<hr/>
 <br/>
 
 **PlayerLeaved**
@@ -182,12 +219,14 @@ Quand un client se connecte, il reçoit un paquet handshake avec les information
    }
 }
 ```
-| Name | Description
+| Nom | Description
 |---|---|
-| _type | Message type |
-| _event | Event type |
-| PlayerLeaved.LUID | Server session ID for the player who leaved |
+| _type | Le type de message |
+| _event | Le type d'event |
+| PlayerLeaved.LUID | ID de session server pour le joueur qui a quitté |
 
+<br/>
+<hr/>
 <br/>
 
 **Score**
@@ -206,18 +245,20 @@ Quand un client se connecte, il reçoit un paquet handshake avec les information
    }
 }
 ```
-| Name | Description
+| Nom | Description
 |---|---|
-| _type | Message type |
-| _event | Event type |
-| Score.LUID | Server session ID for the player |
-| Score.Score | Current score|
-| Score.Accuracy | Current multiplied accuracy |
-| Score.Combo | Current combo |
-| Score.MissCount | Miss & bad cut count for the player |
-| Score.Failed | Did the player failed the map? |
-| Score.Deleted | Did the player quitted the map? |
+| _type | Le type de message |
+| _event | Le type d'event |
+| Score.LUID | ID de session server pour le joueur |
+| Score.Score | Le score actuel |
+| Score.Accuracy | Précision multipliée actuelle |
+| Score.Combo | Combo actuelle |
+| Score.MissCount | Le nombre de miss et de mauvais cut pour le joueur |
+| Score.Failed | Le joueur a-t-il raté la map? |
+| Score.Deleted | Le joueur a-t-il quitté la map? |
 
+<br/>
+<hr/>
 <br/>
 
 [Retourner sur la page d'accueil du Wiki](https://github.com/hardcpp/BeatSaberPlus/wiki)

@@ -1,58 +1,64 @@
  [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
 
-# 1 - Events
+# General
+Todo...
 
-### Chat Bits
+# Settings
+## 1 - Events
+
+#### Chat Bits
 When someone spends bits your channel
 
-### Chat commands
+#### Chat commands
 Allow you to create chat commands and execute actions with them
 
-### Chat Follows
+#### Chat Follows
 When someone follows your channel
 
-### Channel points
+#### Channel points
 Allow you to create channel points rewards and fully configure them and bind some actions to them
 
-### Chat Raids
+NOTE : This event add a Channel point into your Twitch channel. All settings must be set in the game. If the channel point are disabled, it hidden in your Twitch channel too. But if you delete this event from your game, it delete them from your twitch channel too
+
+#### Chat Raids
 When someone raids your channel
 
-### Chat Subscriptions
+#### Chat Subscriptions
 When someone subscribe or subgifts
 
-### Dummy
+#### Dummy
 Is like a function. Dummy event that can get triggered by other events
 
-### Level ended
+#### Level ended
 When you exit a map
 
-### Level paused
+#### Level paused
 When you pause a map
 
-### Level resumed
+#### Level resumed
 When you resume a map
 
-### Level started
+#### Level started
 When you enter a map
 
-### Voice Attack Command
+#### Voice Attack Command
 Bing Voice Attack commands in BS+
 
-# 2 - Conditions
-### Chat Request
+## 2 - Conditions
+#### Chat Request
  - Queue Duration
  - Queue Size
  - Queue Status
-### Event
+#### Event
  - Always Fail
  - Disabled
  - Enabled
-### GamePlay
+#### GamePlay
  - In Menu
  - Playing Map
-### Misc
+#### Misc
  - Cooldown
-### OBS
+#### OBS
 IMPORTANT : Require OBS websocket and mod setup
  - Is connected
  - Is in scene
@@ -64,23 +70,24 @@ IMPORTANT : Require OBS websocket and mod setup
  - Is not streaming
  - Is recording
  - Is streaming
-# 3 - Actions
-### Camera2
+## 3 - Actions
+#### Camera2
  - Switch to default scene
  - Switch to scene
  - Toogle Camera
-### Chat
+#### Chat
  - Send message
  - Toogle Emote Only
  - Toogle visibility
-### Emote Rain
+#### Emote Rain
  - Custom Rain
  - Emote Bomb Rain
  - SubRain
-### Event
+#### Event
  - Execute dummy
  - Toogle
-### GamePlay
+#### GamePlay
+IMPORTANT : Require NoteTweaker
  - Change Bomb Color
  - Change Bomb Scale
  - Change Debris
@@ -95,14 +102,14 @@ IMPORTANT : Require OBS websocket and mod setup
  - Spawn Bomb Pattern
  - Spawn Squat Walls
  - Toogle Hud
-### Misc
+#### Misc
  - Delay
  - Play Sound
  - Wait Menu Scene
  - Wait Playing Scene
-### Note Tweaker
+#### Note Tweaker
  - Switch Profile
-### OBS
+#### OBS
 IMPORTANT : Require OBS websocket and mod setup
  - Rename Last Record
  - Set Record Filename Format
@@ -116,9 +123,9 @@ IMPORTANT : Require OBS websocket and mod setup
  - Toogle Source Audio
  - Toogle Studio Mode
  - Transition
-### Song Chart Visualizer
+#### Song Chart Visualizer
  - Toogle Visibility
-### Twitch
+#### Twitch
  - Add Marler
  - Create Clip
 
@@ -172,6 +179,22 @@ In the middle of the screen you will see the details about the event you just cr
 OBS features are totally integrated into the ChatIntegration module. You doesn't have to install another modules/mods but you enable to configure it if you are in a different port or if you entered a password into your Websocket server.
 
 Different features are wrote on the top. You can do some actions with OBS studio. 
+
+### **How to install OBS Websocket**
+Not available with StreamlabsOBS
+1. Download the latest version of the Websocket on Github [here](https://github.com/obsproject/obs-websocket/releases). Version 5 is uncompatible with BS+. Please download the version 4  
+Select your file correspond of your computer os. For Windows, you can use **...Windows-installer.exe** to install the plugin automatically. You can also download the zip file if you want do it manually
+2. Execute this file and you able to have this window  <picture style="display:flex;">
+  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="/Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Install.png"  width="400px">
+</picture>  Install it and when it done, you can close it  
+
+3. Open OBS Studio. In your first run of OBS with the Websocket, it's automatically setup. To see the Websocket settings, go to **Tools -> obs-websocket Settings**
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="/Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Setup.png"  width="400px">
+</picture>
+
+### **How to setup OBS Websocket**
+to do...
 
 <!-- description - dependences - install - config - notes -->
 

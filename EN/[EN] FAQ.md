@@ -84,6 +84,29 @@ Youtube features can only usable with the patreon only. The youtube integration 
 
 
 
+#### ChatIntegrations
+
+<details><summary><strong>Can I use SpawnSquatWalls and SpawnBombPatterns when I playing Noodle maps ?</strong></summary>
+<p>
+
+No, you can't use this Gameplay changes with Noodle maps. Channel points are refunded automatically in case of failure. Channel points can be (Auto fullfill/Refund must be activated)
+<picture style="display:flex;">
+  <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/FAQ/BeatSaberPlus_ChatIntegrations_Auto_fill-refund.png" style="border-radius:10px;" width="150px">
+</picture>  
+
+</p>
+</details>
+
+<details><summary><strong>What version of Websocket can I use ?</strong></summary>
+<p>
+
+Only the version 4 can be used with the ChatIntegration. V5 was not compatible
+
+</p>
+</details>
+
+
+
 #### MultiplayerPlus
 
 <details><summary><strong>Can i have both multiplayer mods installed, will they work together</strong></summary>
@@ -129,6 +152,22 @@ BS+ and MP+ are only available for the PC version of Beat Saber.
 
 In **bsplus-releases** on Discord
 See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for more informations !
+
+</p>
+</details>
+
+<details><summary><strong>Are wip maps allowed in Multiplayer+?</strong></summary>
+<p>
+
+Wip maps are not allowed beacause Multiplayer+ must have the maps on the BeatSaver server for all players download selected map.
+
+<strong>How to :</strong>
+You can also give the map folder for all players to put it in <strong>< Game Folder >/Beat Saber_Data/CustomLevels</strong>
+All players must have the song folder beacause the downloading from player to players are not allowed.
+After a player put the song into Beat Saber, with the game running, press R to refresh songs  
+
+Explain : Wip maps are not allowed beacause, it was not in Beat Saver and some wip maps can had some issue. But if you want really play wip maps, you can put the song folder into the CustomLevels folder to play it.
+When a player don't have a song, he can't play it and he stuck in the Menu
 
 </p>
 </details><br>
