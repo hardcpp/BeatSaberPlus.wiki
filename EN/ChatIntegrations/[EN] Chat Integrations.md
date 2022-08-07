@@ -10,7 +10,7 @@ Todo...
 ## Events
 
 #### Chat Bits
-When someone spends bits your channel
+When someone spends bits on your channel
 
 #### Chat commands
 Allow you to create chat commands and execute actions with them
