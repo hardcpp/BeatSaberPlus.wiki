@@ -19,9 +19,9 @@ Allow you to create chat commands and execute actions with them
 When someone follows your channel
 
 #### Channel points
-Allow you to create channel points rewards and fully configure them and bind some actions to them
+Allows you to create channel points rewards and fully configure them and bind some actions to them
 
-NOTE : This event add a Channel point into your Twitch channel. All settings must be set in the game. If the channel point are disabled, it hidden in your Twitch channel too. But if you delete this event from your game, it delete them from your twitch channel too
+NOTE : This event adds a Channel point redeem into your Twitch channel. All settings must be set in the game. If the channel points are disabled, it will be hidden in your Twitch channel too. But if you delete this event from your game, it will delete them from your twitch channel also.
 
 #### Chat Raids
 When someone raids your channel
@@ -155,7 +155,7 @@ Start VoiceAttack, On the main window you'll see a tool wrench icon at the botto
 
 ![](Pictures/ChatIntegrations/va_plugin_enabling.png)
 
-If everything worked you should see some BeatSaberPlus message in the logs
+If everything worked you should see some BeatSaberPlus messages in the log.
 
 ![](Pictures/ChatIntegrations/va_plugin_log.png)
 
@@ -173,23 +173,23 @@ It's now time to test it, now say **"My first command"** on your mic, if everyth
 
 Now that the command is created, go to BeatSaber, BeatSaberPlus, ChatIntegration. On the right panel click on the **"New"** button and create an **"VoiceAttackCommand"**
 
-In the middle of the screen you will see the details about the event you just created and a **"Rebind"** button, click on it and say to your mic **"My first command"**. If everything worked BS+ should catch it and show you it did get bind to the event! You can now configure your event and add conditions & actions.
+In the middle of the screen you will see the details about the event you just created and a **"Rebind"** button, click on it and say to your mic **"My first command"**. If everything worked BS+ should catch it and show you it got bound to the event! You can now configure your event and add conditions & actions.
 
 ![](Pictures/ChatIntegrations/va_bs_a.png)
 ![](Pictures/ChatIntegrations/va_bs_b.png)
 
 # 5 - Configuring OBS Integration
-OBS features are totally integrated into the ChatIntegration module. You doesn't have to install another modules/mods but you enable to configure it if you are in a different port or if you entered a password into your Websocket server.
+OBS features are totally integrated into the ChatIntegration module. You don't have to install any other modules/mods but you have to configure it if you are on a different port or if you entered a password into your Websocket server.
 
-Different features are wrote on the top. You can do some actions with OBS studio. 
+Different features are written on the top. You can do some actions within OBS studio.
 
 ### **How to install OBS Websocket**
 Not available with StreamlabsOBS
-1. Download the latest version of the Websocket on Github [here](https://github.com/obsproject/obs-websocket/releases). Version 5 is uncompatible with BS+. Please download the version 4  
+1. Download the latest version of the Websocket on Github [here](https://github.com/obsproject/obs-websocket/releases). Version 5 is incompatible with BS+. Please download version 4.  
 Select your file correspond of your computer os. For Windows, you can use **...Windows-installer.exe** to install the plugin automatically. You can also download the zip file if you want do it manually
-2. Execute this file and you able to have this window  <picture style="display:flex;">
+2. Execute this file to bring up the installation window.  <picture style="display:flex;">
   <img alt="BeatSaberPlus_Accessing_MultiplayerPlus_mod_panel" src="Pictures/ChatIntegrations/BSPlus_ChatIntegrations_OBS_WS_Install.png"  width="400px">
-</picture>  Install it and when it done, you can close it  
+</picture>  Install it and when its done, you can close it 
 
 3. Open OBS Studio. In your first run of OBS with the Websocket, it's automatically setup. To see the Websocket settings, go to **Tools -> Websockets Server Settings (4.x Compat)**
 
