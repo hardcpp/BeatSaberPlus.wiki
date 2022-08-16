@@ -163,7 +163,7 @@ If everything worked you should see some BeatSaberPlus messages in the log.
 
 On the main window of VoiceAttack, Next to the profile name you will see a big square icon with a pen, click on it, a new window should appear. This new window allow you to manage & create commands.
 
-Next click on **New Command** button, a new window will appear, on top you will see a **"When i say** input, please enter **"My first command"**, when it's done press OK, then Done on the previous window.
+Next click on **New Command** button, a new window will appear, on top you will see a **"When i say"** input, please enter **"My first command"**, when it's done press OK, then Done on the previous window.
 
 It's now time to test it, now say **"My first command"** on your mic, if everything worked you should see it appear in the main window with a green square!
 

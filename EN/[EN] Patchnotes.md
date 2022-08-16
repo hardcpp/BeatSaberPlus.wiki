@@ -1,0 +1,124 @@
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
+# **Patch notes | [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-FAQ)**  
+
+All of the patch notes are present in the Discord. The file to download the mod is also below the post
+[How to install](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install)
+
+
+
+<details><summary><strong>V5.0.0 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0)</strong></summary>
+<p>
+
+BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0
+
+This update contains a lot of reworks and bug fixes, you will need to redo your twitch configuration & obs websocket connection (if you use ChatIntegration OBS)
+
+For **Patreon & Supporters** on Discord => Patreon mod need to be updated aswell!
+
+Version 5.0.0 is out
+- **Improved BS+ boot time & resources loading**
+- **Big internals rewrite, reduced CPU usage on heavy tasks and reducing stutters for older CPU models. Reduced RAM & VRAM usage**
+- **Reworked and exposed on http://localhost:8339/ the option to setup a second twich token for whoever want to setup a bot account**
+- **Added an option to connect to twitch channels and blocking message sending (Read only)**
+- **!bsprofile command will now link your BeatLeader profile if you have the mod**
+- **Added a compatibility layer for the Chat API that allow MultiCode-inator, WipBot, Shaffuru to work until they migrate (or i pull request) to the new API**
+- Fixed emotes loading progress bar being jumpy
+- Fixed FFZ emotes with Cloudflare CDN
+- Fixed a softlock when one of the module is now updated
+
+- Chat:
+    - <strong>Improved message insertion performance, emotes loading performance to reduce stutters</strong>
+    - Fixed reverse order
+    - Fixed ping &  highlight colors being too opaque
+    - Discontinued custom font support (for now)
+
+- ChatRequest:
+    - **Fixed some map failed to download because they have folders inside**
+    - **Fixed the freeze/stutter when downloading a map**
+
+- Multiplayer+(V13):
+    - **Improved performances**
+    - **Fix pause menu being almost unclikable**
+    - **Leaderboard will now only show Failed on player that failed the map instead of everyone, and will now display Deleted when someone quit the map**
+    - **Added an overlay websocket**
+    - **Fixed Avatars stopping moving**
+    - **Fixed player list being empty because not scrolling when players leave a room**
+    - **Fixed some map that won't download because they contains folders inside the Zip**
+    - Blacklisted DrinkWater mod (i need to do a PR to fix a softlock)
+    - Arena option will now only show avatar of players that are in the map.
+    - Increased default spacing between avatars
+    - The !room command will display an eror message if the room is private (You can still display the room code in your OBS scene, see the wiki below)
+    - Fixed a soft lock with CinemaMod
+    - Fixed UI overlap with NalulunaMenu music player
+    - Fixed a conflict with SmallMenu mod
+    - Prepare ground for BattleSaber
+    - <strong>Creation of the wiki page with some usefull informations for streammers (WIP) https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Multiplayer-Plus </strong>
+
+- SongOverlay:
+    - Waiting that UserName / UserID are available before starting the server
+
+<picture style="display:flex;">
+  <img alt="Sorry_for_the_potato.png" src="https://cdn.discordapp.com/attachments/889681232626065428/1007873991085674556/Sorry_for_the_potato.png"  width="175px">
+</picture>
+</p>
+</details>
+
+
+
+
+
+<details><summary><strong>V4.6.1 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0)</strong></summary>
+<p>
+
+BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0
+
+Version 4.6.1 is out
+- SongOverlay:
+    - Fixed an issue for Song cover image loading that could some issue on scene switch
+- Multiplayer+(V12):
+    - **Added an option to disable score submission**
+    - **Avatars movements is now free & working for everyone**
+    - **Removed Arena room type and instead make it as an option inside the room to see/not see other player while playing**
+    - UI rework for more clarity, moved room code see/regen/private on the title bar  https://puu.sh/JcPsD/4fc3134907.jpg (look down)
+    - Room size increased to 40 for Patreons
+    - Fixed an issue with CinemaMod staying active on unrelated maps
+    - Minor bug fixes
+<picture style="display:flex;">
+  <img alt="4fc3134907.jpg" src="https://puu.sh/JcPsD/4fc3134907.jpg"  width="450px">
+</picture>
+</p>
+</details>
+
+
+
+
+<details><summary><strong>V4.6.0 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0)</strong></summary>
+<p>
+
+BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0
+
+Version 4.6.0 is out
+- SongOverlay:
+    - Fixed Health, Time, TimeMultiplier datas
+- Multiplayer+(V11):
+    - **New arena room kind where you see other players playing with you** https://cdn.discordapp.com/attachments/847200993120223352/999779241661042768/unknown.png
+    - **Fix many soft locks / bugs**
+    - **Fix avatars disapearing for real this time!**
+    - **Avatars now have sabers in the lobby when a map is played**
+    - Fixed rank indicator & countdown & player names weird font / glitches
+    - Server rewritten from scratch to allow me implementing different kind of rooms
+    - Fixed some map not loading issues
+    - Fixed player name rich text exploit 
+
+<picture style="display:flex;">
+  <img alt="4fc3134907.jpg" src="https://puu.sh/JcPsD/4fc3134907.jpg"  width="450px">
+</picture>
+</p>
+</details>
+<br>
+<br>
+
+
+
+
+[Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)

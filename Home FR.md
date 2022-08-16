@@ -4,7 +4,9 @@
 
 **Patreon** [https://www.patreon.com/BeatSaberPlus](https://www.patreon.com/BeatSaberPlus) **Uniquement si vous voulez participer au développement de ce projet !**
 
-Version actuelle : 4.6.1
+**[LIRE LES NOTES DE MISE A JOUR ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
+
+Version actuelle : 5.0.0
 
 IMPORTANT Tous les modules sont désactivés par défaut, vous pouvez les activer dans BeatSaberPlus -> Settings  
 IMPORTANT Lorsque vous activez le module de chat Twitch, cela ouvre une page dans votre navigateur poue le configurer  
@@ -60,6 +62,7 @@ IMPORTANT Lorsque vous activez le module Multiplayer+, vous pouvez le configurer
 	 - Avec votre configuration de Multiplayer+, vous pouvez attribuer une permission au modérateur, au vip ou aux viewers pour afficher le code de la room avec la commande "!room"
 	 - Support des musiques custom et de BeatSaver
 	 - Supporte Score Saber et BeatLeader
+	 - Peut désactiver l'envoi des scores
 	 - Supporte les maps Noodle, Chroma et 360/90°
 	 - Les avatars en jeu avec synchronisation des mouvements
 	 - Une option dans vos room permet de cacher ou d'afficher tous les autres joueurs pendant une partie
@@ -84,6 +87,8 @@ Avant d'installer le mod BeatSaberPlus, vous devez avoir les dépendances et lib
 2. Extraire tous les fichiers ou les fichiers dont vous avez besoin dans le dossier **BeatSaber/Plugin**
 
 3. Ouvrir Beat Saber et regardez le panneau de gauche qui contient le mod BeatSaberPlus. Cliquez dessus et vous pouvez voir quelque modules désactivé par défaut. Allez sur **setting** et activez/désactivez vos modules !
+
+**[LIRE LES NOTES DE MISE A JOUR ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
 **Modules activés par défaut**  
  - Chat

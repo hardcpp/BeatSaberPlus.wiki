@@ -4,7 +4,9 @@
 
 **Patreon** [https://www.patreon.com/BeatSaberPlus](https://www.patreon.com/BeatSaberPlus) **if you want to support this project development!**
 
-Current version : 4.6.1
+**[READ THE PATCH NOTES ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
+
+Current version : 5.0.0
 
 IMPORTANT All modules are disabled by default, you can enable then in BeatSaberPlus -> Settings  
 IMPORTANT When you enable Chat module, it will open a page in your browser for configuring it  
@@ -62,9 +64,10 @@ IMPORTANT When you enable Multiplayer+ module, you can setup then in BeatSaberPl
 	 - With your multiplayer+ setup, you can manage the permission for Mods, Vips or users to be able to get the code in chat with ‘!room’ or no
 	 - Custom Songs with BeatSaver support
 	 - ScoreSaber and BeatLeader support
+	 - Can disable your score submission
 	 - Noodle/Chroma & 360/90 maps support
 	 - In game avatars & movement sync
-	 - An option inside the room to see/not see other player while playing included (arena)
+	 - An option inside the room to see/not see other player while playing included
  - **NoteTeaker:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#note-tweaker))   
 	 - Profiles can be created and [ChatIntegrations](https://github.com/hardcpp/BeatSaberPlus/wiki#chat-integrations) can switch it with your events
 	 - Changing any parts of notes like dots(with sliders or not), arrow, arcs, note or bomb scale
@@ -86,6 +89,8 @@ Before install the BeatSaberPlus mod, you must have the cores and libs dependenc
 2. Extract all files or most files you need in **BeatSaber/Plugin** folder
 
 3. Open Beat Saber and see the left panel that contain BeatSaberPlus mod. Click on them and you can see most of your modules disabled by default. Go to **setting** and enable your modules.
+
+**[READ THE PATCH NOTES ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
 <!-- -->
 
