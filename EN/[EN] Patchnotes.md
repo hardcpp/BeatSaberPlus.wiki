@@ -1,5 +1,5 @@
 [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
-# **Patch notes | [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-FAQ)**  
+# **Patch notes**  <!-- | [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-FAQ) -->
 
 All of the patch notes are present in the Discord. The file to download the mod is also below the post
 [How to install](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install)
