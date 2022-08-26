@@ -85,8 +85,31 @@ Current room code GUV87
 
 # **5 - OBS integration (Leaderboard overlay)**
 
-1. In OBS, add a WebBrowser source.
-2. todo...
+**Get the link of the overlay**
+
+Get the overlay of your choice, per example from :  
+–	[https://theblackparrot.me/bs/#overlays](https://theblackparrot.me/bs/#overlays)
+–	[https://github.com/HyldraZolxy/BeatSaber-Overlay#beatsaber-overlay](https://github.com/HyldraZolxy/BeatSaber-Overlay#beatsaber-overlay)
+
+Follow the steps for the setup of the overlay so it looks the way you want (Scale, Position, …) and copy the link given
+
+**Add to the stream software**
+
+In your streaming software ( OBS, Streamlabs, …) add a new browser source in your sources of the desired scene and paste the link gotten from previous step.  
+
+The resolution of the overlay have to match your stream output resolution : 1920x1080 if you stream in 1080p, 1080x720 if you stream in 720p, etc…  
+
+Example :  
+
+<picture style="display:flex;">
+  <img alt="BSP_OBS_SETUP" src="/Pictures/MultiplayerPlus/BSP_OBS_SETUP.png"  width="500px">
+</picture>
+
+IMPORTANT : Do not touch the Custom CSS, it will make the overlay malfunction
+
+**You're good to go !**  
+
+You can test if it works by launching your game and checking in your streaming software with the browser source active
 
 <br/>
 

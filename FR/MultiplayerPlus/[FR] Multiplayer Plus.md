@@ -85,8 +85,31 @@ Current room code GUV87
 
 # **5 - OBS integration (Leaderboard overlay)**
 
-1. Dans OBS, ajouter une source Navigateur.
-2. todo...
+**Obtenir le lien de l'overlay**
+
+Prenez l'overlay de votre choxi, par exemple depuis :
+–	[https://theblackparrot.me/bs/#overlays](https://theblackparrot.me/bs/#overlays) (TheBlackParrot)
+–	[https://github.com/HyldraZolxy/BeatSaber-Overlay#beatsaber-overlay](https://github.com/HyldraZolxy/BeatSaber-Overlay#beatsaber-overlay) (HyldraZolxy)
+
+Suivez les étapes pour la configuration de l'overlay afin qu'il ressemble à ce que vous souhaitez (Echelle, position, ...) et copiez le lien donné
+
+**Ajouter au logiciel de stream**
+
+Dans votre logiciel de streaming ( OBS, Streamlabs, …) ajoutez une nouvelle source de navigateur dans la source de la scène désiré et collez le lien obtenu depuis l'étape précédente
+
+La résolution de l'overlay doit correspondre à la résolution de sortie du stream : 1920x1080 si votre stream est en 1080p, 1080x720 si votre stream est en 720p, etc...
+
+Exemple :  
+
+<picture style="display:flex;">
+  <img alt="BSP_OBS_SETUP" src="/Pictures/MultiplayerPlus/BSP_OBS_SETUP.png"  width="500px">
+</picture>
+
+IMPORTANT : Ne touchez pas à la customisation du css, cela peut faire disfonctionner l'overlay ou causer des soucis d'affichage
+
+**Vous êtes prêt pour continuer !**  
+
+Vous pouvez tester si cela fonctionne en lançant votre jeu et en vérifiant dans votre logiciel de streaming avec la source du navigateur actif
 
 <br/>
 
