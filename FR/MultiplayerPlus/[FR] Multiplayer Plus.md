@@ -102,7 +102,7 @@ La résolution de l'overlay doit correspondre à la résolution de sortie du str
 Exemple :  
 
 <picture style="display:flex;">
-  <img alt="BSP_OBS_SETUP" src="/Pictures/MultiplayerPlus/BSP_OBS_SETUP.png"  width="500px">
+  <img alt="BSP_OBS_SETUP" src="Pictures/MultiplayerPlus/BSP_OBS_SETUP.png"  width="500px">
 </picture>
 
 IMPORTANT : Ne touchez pas à la customisation du css, cela peut faire disfonctionner l'overlay ou causer des soucis d'affichage

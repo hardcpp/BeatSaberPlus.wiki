@@ -102,7 +102,7 @@ The resolution of the overlay have to match your stream output resolution : 1920
 Example :  
 
 <picture style="display:flex;">
-  <img alt="BSP_OBS_SETUP" src="/Pictures/MultiplayerPlus/BSP_OBS_SETUP.png"  width="500px">
+  <img alt="BSP_OBS_SETUP" src="Pictures/MultiplayerPlus/BSP_OBS_SETUP.png"  width="500px">
 </picture>
 
 IMPORTANT : Do not touch the Custom CSS, it will make the overlay malfunction
