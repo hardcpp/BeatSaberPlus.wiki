@@ -85,7 +85,7 @@ Current room code GUV87
 
 # **5 - OBS integration (Leaderboard overlay)**
 
-### Obtenir le lien de l'overlay
+**Obtenir le lien de l'overlay**
 
 Prenez l'overlay de votre choxi, par exemple depuis :
 –	[https://theblackparrot.me/bs/#overlays](https://theblackparrot.me/bs/#overlays) (TheBlackParrot)
@@ -93,7 +93,7 @@ Prenez l'overlay de votre choxi, par exemple depuis :
 
 Suivez les étapes pour la configuration de l'overlay afin qu'il ressemble à ce que vous souhaitez (Echelle, position, ...) et copiez le lien donné
 
-### Ajouter au logiciel de stream
+**Ajouter au logiciel de stream**
 
 Dans votre logiciel de streaming ( OBS, Streamlabs, …) ajoutez une nouvelle source de navigateur dans la source de la scène désiré et collez le lien obtenu depuis l'étape précédente
 
@@ -107,7 +107,7 @@ Exemple :
 
 IMPORTANT : Ne touchez pas à la customisation du css, cela peut faire disfonctionner l'overlay ou causer des soucis d'affichage
 
-### Vous êtes prêt pour continuer !
+**Vous êtes prêt pour continuer !**  
 
 Vous pouvez tester si cela fonctionne en lançant votre jeu et en vérifiant dans votre logiciel de streaming avec la source du navigateur actif
 

@@ -85,7 +85,7 @@ Current room code GUV87
 
 # **5 - OBS integration (Leaderboard overlay)**
 
-### Get the link of the overlay
+**Get the link of the overlay**
 
 Get the overlay of your choice, per example from :  
 –	[https://theblackparrot.me/bs/#overlays](https://theblackparrot.me/bs/#overlays)
@@ -93,7 +93,7 @@ Get the overlay of your choice, per example from :
 
 Follow the steps for the setup of the overlay so it looks the way you want (Scale, Position, …) and copy the link given
 
-### Add to the stream software
+**Add to the stream software**
 
 In your streaming software ( OBS, Streamlabs, …) add a new browser source in your sources of the desired scene and paste the link gotten from previous step.  
 
@@ -107,7 +107,7 @@ Example :
 
 IMPORTANT : Do not touch the Custom CSS, it will make the overlay malfunction
 
-### You're good to go !
+**You're good to go !**  
 
 You can test if it works by launching your game and checking in your streaming software with the browser source active
 
