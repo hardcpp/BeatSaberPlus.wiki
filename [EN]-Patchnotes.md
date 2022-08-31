@@ -5,6 +5,55 @@ All of the patch notes are present in the Discord. The file to download the mod 
 [How to install](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install)
 
 
+<details><summary><strong>V5.0.1 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1)</strong></summary>
+<p>
+
+BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1
+
+Version 5.0.1 is out
+
+Version 5.0.1 is out
+- Fixed a bug when recaching all emotes
+- **Chat**:
+    - **Fixed wrong badge order**
+
+- **ChatEmoteRain**:
+    - **Big rewrite of the internals, fix stutters/framedrops when loading new emotes**
+    - **Fixed emotes not loading if the chat is not activated**
+    - **Fixed broken settings UI since last update**
+
+- **ChatIntegration**:
+    - **Fixed stutters/framedrop with custom emotes rains**
+
+- **ChatRequest**:
+    - **The !modadd command now have an additional parameter to replace the requester name. Exemple: "!modadd 25f @Vred0_"** [https://puu.sh/Jizkp/40a71ac8ad.png](url)
+    <picture style="display:flex;">
+    <img alt="Sorry_for_the_potato.png" src="https://puu.sh/Jizkp/40a71ac8ad.png"  width="350px">
+    </picture>
+    - Fixed a possible database corruption
+
+- **Multiplayer+**:
+    - **Fixed all known issues of map not loading or player staying in lobby when the map start(With the exception of the next line below)**
+    - When you open MP+ on 1.23.0 you will have a warning message about Chroma causing issues on this particular game version, and will be encourage to upgrade to 1.24.0
+    - **Lobbies will only 1 players will have almost no wait time when starting/ending a map** (Usefull when waiting for players to join)
+    - **Fixed a soft lock when you loose internet access during a map**
+    - **Added a Tournament room type when creating a room, that will create a Private room with the host in spectate mode(Considered as coordinator) with in song rank UI disabled and arena mode force disabled**
+    - Fix an error related to modifiers and BeatLeader
+    - **Added an "Allow on private room (HostOnly) option for the !room command (disabled by default)**
+    - The !room command will display an error message on Tournament rooms
+
+- **SongOverlay**:
+    - Fix a compatibility/performance issue with upcoming BeatLeader in game replays!
+
+- **SongChartVisualizer**:
+    - Fix a compatibility/performance issue with upcoming BeatLeader in game replays!
+
+
+</details>
+
+
+
+
 
 <details><summary><strong>V5.0.0 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0)</strong></summary>
 <p>
