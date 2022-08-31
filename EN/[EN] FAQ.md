@@ -24,7 +24,7 @@ Note : With each update, HardCPP displays the compatible versions in the name of
 <details><summary><strong>Which version of BeatSaber is supported?</strong></summary>
 <p>
 
-The versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 of Beat Saber can be used with all modules
+The versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 -> 1.24.1 of Beat Saber can be used with all modules
 
 </p>
 </details>
