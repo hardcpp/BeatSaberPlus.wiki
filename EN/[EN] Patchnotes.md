@@ -5,6 +5,26 @@ All of the patch notes are present in the Discord. The file to download the mod 
 [How to install](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install)
 
 
+
+
+<details><summary><strong>V5.0.1 HOTFIX(BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1)</strong></summary>
+<p>
+
+BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1
+
+Version 5.0.1 (HOTFIX) is out
+
+
+**Fix map downloading issues in ChatRequest/MP+ for players having bad/slow internet**
+</p>
+
+</details>
+
+
+
+
+
+
 <details><summary><strong>V5.0.1 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1)</strong></summary>
 <p>
 
@@ -12,6 +32,7 @@ BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1
 
 Version 5.0.1 is out
 
+Version 5.0.1 is out
 - Fixed a bug when recaching all emotes
 - **Chat**:
     - **Fixed wrong badge order**
