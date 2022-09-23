@@ -106,6 +106,27 @@ Uniquement la version 4 du Websocket est compatible avec le ChatIntegration. La 
 </details>
 
 
+<details><summary><strong>La v28 d'obs est-elle compatible avec le Chat Integration ?</strong></summary>
+<p>
+
+La V28 est compatible à condition de prendre la version (4.9.1-compat (OBS 28+))[https://github.com/obsproject/obs-websocket/releases/tag/4.9.1-compat]
+
+</p>
+</details>
+
+
+
+
+#### Emote Rain
+
+<details><summary><strong></strong></summary>
+<p>
+
+
+</p>
+</details>
+
+
 
 #### MultiplayerPlus
 
