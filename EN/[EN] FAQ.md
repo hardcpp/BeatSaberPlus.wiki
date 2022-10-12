@@ -16,7 +16,6 @@ Yes you can but provided you include the BeatSaberPlus.dll file in your Plugin f
 
 Yes, all your dlls that you have integrated with Beat Saber need to be updated  
 
-Note : With each update, HardCPP displays the compatible versions in the name of the zip file
 
 </p>
 </details>
@@ -24,7 +23,12 @@ Note : With each update, HardCPP displays the compatible versions in the name of
 <details><summary><strong>Which version of BeatSaber is supported?</strong></summary>
 <p>
 
-The versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 -> 1.24.1 of Beat Saber can be used with all modules
+The versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 -> 1.24.1 -> 1.25 of Beat Saber can be used with all modules
+
+BS+ V5.0.1 HOTFIX -> 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 -> 1.24.1
+BS+ V5.0.2 -> 1.25
+
+Note : With each update, HardCPP displays the compatible versions in the name of the zip file
 
 </p>
 </details>

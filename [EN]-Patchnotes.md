@@ -7,6 +7,24 @@ All of the patch notes are present in the Discord. The file to download the mod 
 
 
 
+<details><summary><strong>V5.0.2 (BEAT SABER  1.25)</strong></summary>
+<p>
+
+BEAT SABER  1.25
+
+Version 5.0.1 (HOTFIX) is out
+- Fix multiplayer for 1.25.0
+- Minor bug fixes
+
+</p>
+
+</details>
+
+
+
+
+
+
 <details><summary><strong>V5.0.1 HOTFIX(BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1)</strong></summary>
 <p>
 
