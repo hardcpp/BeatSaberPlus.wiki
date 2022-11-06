@@ -7,6 +7,53 @@ All of the patch notes are present in the Discord. The file to download the mod 
 
 
 
+
+
+
+
+
+
+<details><summary><strong>V5.0.3 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1 & 1.25.0 & 1.25.1)</strong></summary>
+<p>
+BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1
+BEAT SABER  1.25.0 & 1.25.1
+
+This update took me more time than expected, any feature that i might have talk about and not included in this update are delayed to the next ones :)
+
+Version 5.0.3 the baguette'aniversary:
+- Fix issue with fonts
+- **Fix invalid gradient names in chat**
+- **ChatIntegrations**:
+    - Fix bad scene detection (Menu/Playing) after a map restart
+- **ChatRequest**
+    - **The command !bsrhelp can now ping a different user like *!bsrhelp @hardcpp* **
+    - Will ignore any command from a temporarly joined channel from MP+
+- **GameTweaker**
+    - Fix world particles removal not working after a map restart
+- **Multiplayer+** (V16):
+    - **Added an option to automaticly join Host twitch chat if live** https://freeimage.host/i/capture4.pfzxBj
+    - **New context menu/panel for players with option to join/leave twitch chat and/or open the stream in browser if live** https://freeimage.host/i/capture3.pfznLb
+    - **New room type FitBeat (Behave like a regular room but display a Health warning message)**
+    - **Automatic tag system for rooms based on tags present on BeatSaver** https://freeimage.host/i/capture6.pfzu2V
+    - Added a camera icon next to the player name to indicate if the player is live or not (Twitch & Youtube)
+    - Added icons in the avatars names (Host / Streaming)
+    - Fix a bug where the module could be disabled and the main button not working
+    - Added a warning message if you installed the wrong BS+ version for your game
+    - Minor perfomance/bug fixes
+- **SongChartVisualizer**
+    - Fix the graph not showing after a map restart
+- **SongOverlay**:
+    - Fix overlay being stuck after a map restart
+</p>
+</details>
+
+
+
+
+
+
+
+
 <details><summary><strong>V5.0.2 (BEAT SABER  1.25)</strong></summary>
 <p>
 

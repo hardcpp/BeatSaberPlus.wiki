@@ -6,9 +6,10 @@
 
 **[LIRE LES NOTES DE MISE A JOUR ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
-Version actuelle : 5.0.2
+Version actuelle : 5.0.3  
+BeatSaber : 1.21 à 1.25.1
 
-IMPORTANT Tous les modules sont désactivés par défaut, vous pouvez les activer dans BeatSaberPlus -> Settings  
+IMPORTANT Quelque modules sont désactivés par défaut, vous pouvez les activer dans BeatSaberPlus -> Settings  
 IMPORTANT Lorsque vous activez le module de chat Twitch, cela ouvre une page dans votre navigateur poue le configurer  
 IMPORTANT Lorsque vous activez le module Multiplayer+, vous pouvez le configurer dans BeatSaberPlus -> Multiplayer+. Pour utiliser Multiplayer+, ne cliquez pas sur le bouton **En ligne** mais sur **Multiplayer+** sur le panneau de gauche  
 
@@ -87,6 +88,8 @@ Avant d'installer le mod BeatSaberPlus, vous devez avoir les dépendances et lib
 2. Extraire tous les fichiers ou les fichiers dont vous avez besoin dans le dossier **BeatSaber/Plugin**
 
 3. Ouvrir Beat Saber et regardez le panneau de gauche qui contient le mod BeatSaberPlus. Cliquez dessus et vous pouvez voir quelque modules désactivé par défaut. Allez sur **setting** et activez/désactivez vos modules !
+
+Pour configurer le le chat Twitch, rendez-vous sur la page [[FR] Basic Setup](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Basic-Setup)
 
 **[LIRE LES NOTES DE MISE A JOUR ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 

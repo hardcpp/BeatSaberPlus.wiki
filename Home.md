@@ -6,11 +6,12 @@
 
 **[READ THE PATCH NOTES ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
-Current version : 5.0.2
+Current version : 5.0.3  
+BeatSaber : 1.21 to 1.25.1  
 
-IMPORTANT All modules are disabled by default, you can enable then in BeatSaberPlus -> Settings  
+IMPORTANT Most of the modules are disabled by default, you can enable then in BeatSaberPlus -> Settings  
 IMPORTANT When you enable Chat module, it will open a page in your browser for configuring it  
-IMPORTANT When you enable Multiplayer+ module, you can setup then in BeatSaberPlus -> Multiplayer+. To use the Multiplayer+ mod, don't use the **Online** button but use the **Multiplayer+** button on the left panel !    
+IMPORTANT When you enable Multiplayer+ module, you can setup them in BeatSaberPlus -> Multiplayer+. To use the Multiplayer+ mod, don't use the **Online** button but use the **Multiplayer+** button on the left panel !   
 
 # **1 - Features**
  - **Chat:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat))
@@ -89,6 +90,8 @@ Before install the BeatSaberPlus mod, you must have the cores and libs dependenc
 2. Extract all files or most files you need in **BeatSaber/Plugin** folder
 
 3. Open Beat Saber and see the left panel that contain BeatSaberPlus mod. Click on them and you can see most of your modules disabled by default. Go to **setting** and enable your modules.
+
+To setup the Twitch chat, go to [[EN] Basic Setup](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Basic-Setup)
 
 **[READ THE PATCH NOTES ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
