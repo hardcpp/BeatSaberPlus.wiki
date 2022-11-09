@@ -22,7 +22,7 @@ Oui, tous vos dll que vous avez intégrés à Beat Saber doivent être mises à 
 <details><summary><strong>Quelle version du jeu est supporté par BeatSaberPlus ?</strong></summary>
 <p>
 
-Les versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 -> 1.24.1 -> 1.25 & 1.25.1 de Beat Saber sont utilisables avec les modules  
+Les versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 -> 1.24.1 -> 1.25 -> 1.25.1 -> 1.26 de Beat Saber sont utilisables avec les modules  
 
 Note : A chaque mise à jour, HardCPP affiche les versions compatibles dans le nom du fichier zip
 

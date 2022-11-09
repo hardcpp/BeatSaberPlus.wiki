@@ -7,7 +7,7 @@
 **[LIRE LES NOTES DE MISE A JOUR ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
 Version actuelle : 5.0.3  
-BeatSaber : 1.21 à 1.25.1
+BeatSaber : 1.21 à 1.26
 
 IMPORTANT Quelque modules sont désactivés par défaut, vous pouvez les activer dans BeatSaberPlus -> Settings  
 IMPORTANT Lorsque vous activez le module de chat Twitch, cela ouvre une page dans votre navigateur poue le configurer  

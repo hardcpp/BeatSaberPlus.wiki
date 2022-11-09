@@ -13,10 +13,10 @@ All of the patch notes are present in the Discord. The file to download the mod 
 
 
 
-<details><summary><strong>V5.0.3 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1 & 1.25.0 & 1.25.1)</strong></summary>
+<details><summary><strong>V5.0.3 (BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1 & 1.25.0 & 1.25.1 & 1.26)</strong></summary>
 <p>
 BEAT SABER  1.21.0 & 1.22.0 & 1.22.1 & 1.23.0 & 1.24.0 & 1.24.1
-BEAT SABER  1.25.0 & 1.25.1
+BEAT SABER  1.25.0 & 1.25.1 & 1.26
 
 This update took me more time than expected, any feature that i might have talk about and not included in this update are delayed to the next ones :)
 
