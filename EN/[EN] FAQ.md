@@ -43,7 +43,7 @@ BS+ and all modules are only available for the PC version of Beat Saber.
 <details><summary><strong>Where can I download BeatSaber+?</strong></summary>
 <p>
 
-In **bsplus-releases** on Discord  
+In <strong>Release</strong> in <strong>Beat Saber Plus (BS+)</strong> on Discord  
 See [here](https://github.com/hardcpp/BeatSaberPlus/wiki#2---How-to-Install) for more information!
 
 </p>
