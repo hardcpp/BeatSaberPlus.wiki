@@ -1,17 +1,17 @@
 # BeatSaberPlus (BS+)  |  [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/Home-FR)
 
-**Discord** https://discord.gg/63ebPMC (**Download, Support, Testing, Early releases** and cool new mods coming soon)
-
+**Discord** https://discord.gg/63ebPMC (**Download, Support, Testing, Early releases** and cool new mods coming soon)  
 **Patreon** [https://www.patreon.com/BeatSaberPlus](https://www.patreon.com/BeatSaberPlus) **if you want to support this project development!**
 
 **[READ THE PATCH NOTES ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
 Current version : 5.0.3  
-BeatSaber : 1.21 to 1.26
+BeatSaber compatibility : 1.21 to 1.27
 
-IMPORTANT Most of the modules are disabled by default, you can enable then in BeatSaberPlus -> Settings  
-IMPORTANT When you enable Chat module, it will open a page in your browser for configuring it  
-IMPORTANT When you enable Multiplayer+ module, you can setup them in BeatSaberPlus -> Multiplayer+. To use the Multiplayer+ mod, don't use the **Online** button but use the **Multiplayer+** button on the left panel !   
+**Important:** Most modules are disabled by default. Enable them in BeatSaberPlus -> Settings.
+
+*   If you enable the Chat module, it will open a page in your browser for configuration.
+*   To use the Multiplayer+ module, go to BeatSaberPlus -> Multiplayer+ and set it up. Use the **Multiplayer+** button on the left panel instead of the **Online** button.  
 
 # **1 - Features**
  - **Chat:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#chat))
@@ -78,6 +78,13 @@ IMPORTANT When you enable Multiplayer+ module, you can setup them in BeatSaberPl
 	 - Preview map difficulty with a nice and beautiful graph in game that illustrate NPS (Notes per second).
 	 - Support for 90 & 360 levels.
 	 - Lot of customization options (Colors, Legend, Dash lines...).
+ - **SongOverlay:** 
+	 - Send game information to some overlays that are compatible with BS+
+	 	- Game version
+		- Game status (menu, playing)
+		- Map info before playing a map
+		- Pause or resume events
+		- Score events (JSON format)
 
 # **2 - How to Install**
 
@@ -332,6 +339,7 @@ This module make a little graph for you to see the map difficulty in time when y
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Song-Chart-Visualizer)
 
 ## **Song Overlay**
-work in progress...
+[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Overlay)
+[Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Song-Overlay)
 
 # **For other questions, see the FAQ [Here](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-FAQ)**

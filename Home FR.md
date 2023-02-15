@@ -7,11 +7,13 @@
 **[LIRE LES NOTES DE MISE A JOUR ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
 Version actuelle : 5.0.3  
-BeatSaber : 1.21 à 1.26
+BeatSaber compatibility : 1.21 à 1.27
 
-IMPORTANT Quelque modules sont désactivés par défaut, vous pouvez les activer dans BeatSaberPlus -> Settings  
-IMPORTANT Lorsque vous activez le module de chat Twitch, cela ouvre une page dans votre navigateur poue le configurer  
-IMPORTANT Lorsque vous activez le module Multiplayer+, vous pouvez le configurer dans BeatSaberPlus -> Multiplayer+. Pour utiliser Multiplayer+, ne cliquez pas sur le bouton **En ligne** mais sur **Multiplayer+** sur le panneau de gauche  
+**Important :** La plupart des modules sont désactivés par défaut. Activez-les dans BeatSaberPlus -> Paramètres.
+
+*   Si vous activez le module Chat, une page de configuration s'ouvrira dans votre navigateur.
+*   Pour utiliser le module Multiplayer+, allez dans BeatSaberPlus -> Multiplayer+ et configurez-le. Utilisez le bouton **Multiplayer+** sur le panneau de gauche au lieu du bouton **En ligne**. 
+
 
 # **1 - Les fonctionnalités**
 
@@ -76,6 +78,13 @@ IMPORTANT Lorsque vous activez le module Multiplayer+, vous pouvez le configurer
 	 - Prévisualisez la difficulté de la map avec un joli et beau graphique en jeu qui illustre les NPS (Notes par seconde).
 	 - Niveaux à 90/360° supportés
 	 - Beaucoup d'options de personnalisation (Couleurs, Legendes, Lignes pointillées ...).
+ - **SongOverlay :**
+	 - Envoie des informations du jeu à certains overlay compatibles avec BS+ :
+	 	- Version du jeu
+		- Statut du jeu (menu, en jeu)
+		- Informations sur la map avant de jouer une carte
+		- Événements de pause ou de reprise
+		- Informations sur score actuel
 
 # **2 - Comment l'installer**
 
@@ -326,5 +335,9 @@ This module make a little graph for you to see the map difficulty in time when y
 
 [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Chart-Visualizer)
 [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Song-Chart-Visualizer)
+
+## **Song Overlay**
+[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Overlay)
+[Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Song-Overlay)
 
 # **Pour d'autres questions, voir le FAQ [ICI](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-FAQ)**
