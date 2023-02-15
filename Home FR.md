@@ -78,7 +78,7 @@ BeatSaber compatibility : 1.21 à 1.27
 	 - Prévisualisez la difficulté de la map avec un joli et beau graphique en jeu qui illustre les NPS (Notes par seconde).
 	 - Niveaux à 90/360° supportés
 	 - Beaucoup d'options de personnalisation (Couleurs, Legendes, Lignes pointillées ...).
- - **SongOverlay :**
+ - **SongOverlay :** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#song-overlay))
 	 - Envoie des informations du jeu à certains overlay compatibles avec BS+ :
 	 	- Version du jeu
 		- Statut du jeu (menu, en jeu)
@@ -90,7 +90,7 @@ BeatSaber compatibility : 1.21 à 1.27
 
 Avant d'installer le mod BeatSaberPlus, vous devez avoir les dépendances et librairies répertoriées au bas de cette partie. Vous pouvez installer ces dépendances avec [ModAssistant](https://github.com/Assistant/ModAssistant/releases)
 
-1. Rejoinez mon serveur Discord par [ce lien](https://discord.gg/63ebPMC) et rendez-vous sur le salon **bsplus-releases** pour télécharger la dernière version de BeatSaberPlus !   
+1. Rejoinez mon serveur Discord par [ce lien](https://discord.gg/63ebPMC) et rendez-vous sur le salon <strong>Release</strong> dans <strong>Beat Saber Plus (BS+)</strong> pour télécharger la dernière version de BeatSaberPlus !   
 
 	Note : Ce fichier est un fichier qui contient plusieurs fichiers. Il contient différents modules optionels mais ces modules dépendent du fichier **BeatSaberPlus.dll**. Les correctifs rapides peuvent être publiés dans ce canal. **Voir l'utilité et les fonctionnalités de chaque module en haut**
 

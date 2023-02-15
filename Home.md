@@ -78,7 +78,7 @@ BeatSaber compatibility : 1.21 to 1.27
 	 - Preview map difficulty with a nice and beautiful graph in game that illustrate NPS (Notes per second).
 	 - Support for 90 & 360 levels.
 	 - Lot of customization options (Colors, Legend, Dash lines...).
- - **SongOverlay:** 
+ - **SongOverlay:** ([Documentation](https://github.com/hardcpp/BeatSaberPlus/wiki#song-overlay))
 	 - Send game information to some overlays that are compatible with BS+
 	 	- Game version
 		- Game status (menu, playing)
@@ -90,7 +90,7 @@ BeatSaber compatibility : 1.21 to 1.27
 
 Before install the BeatSaberPlus mod, you must have the cores and libs dependencies listed at the bottom of this part. You can install dependencies with [ModAssistant](https://github.com/Assistant/ModAssistant/releases)
 
-1. Join my Discord server by [this link](https://discord.gg/63ebPMC) and go to the **bsplus-releases** channel to download the latest version of BeatSaberPlus !   
+1. Join my Discord server by [this link](https://discord.gg/63ebPMC) and go to the <strong>Release</strong> in <strong>Beat Saber Plus (BS+)</strong> channel to download the latest version of BeatSaberPlus !   
 
 	Note : The file is a zip file and contain some files. It contain differents optionals modules but the modules depends **BeatSaberPlus.dll** file. Hot Fixes can be published in this channel. **See the module usefulness and features on top**
 
