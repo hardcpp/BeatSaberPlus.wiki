@@ -6,8 +6,8 @@
 
 **[LIRE LES NOTES DE MISE A JOUR ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
-Version actuelle : 5.0.3  
-BeatSaber compatibility : 1.21 à 1.27
+Version actuelle : 5.0.6  
+Versions compatibles de BeatSaber : 1.25.0 à 1.28.0  
 
 **Important :** La plupart des modules sont désactivés par défaut. Activez-les dans BeatSaberPlus -> Paramètres.
 

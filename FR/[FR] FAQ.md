@@ -25,7 +25,7 @@ Oui, toutes les DLL que vous avez intégrées à Beat Saber doivent être mises 
 <details><summary><strong>Quelle version de BeatSaber est prise en charge ?</strong></summary>
 <p>
 
-Les versions 1.21 -> 1.22 -> 1.22.1 -> 1.23 -> 1.24 -> 1.24.1 -> 1.25 -> 1.25.1 -> 1.26 -> 1.27 de Beat Saber peuvent être utilisées avec tous les modules.
+Les versions 1.25.0 à 1.28.0 de Beat Saber peuvent être utilisées avec tous les modules.
 
 Note : À chaque mise à jour, HardCPP affiche les versions compatibles dans le nom du fichier zip.
 
