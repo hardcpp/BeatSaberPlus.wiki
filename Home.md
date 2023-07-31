@@ -1,7 +1,7 @@
 # BeatSaberPlus (BS+)
 
-**Discord** https://discord.gg/63ebPMC (**Download, Support, Testing, Early releases** and cool new mods coming soon)  
-**Patreon** [https://www.patreon.com/BeatSaberPlus](https://www.patreon.com/BeatSaberPlus) **if you want to support this project development!**
+**Discord** [https://discord.chatplex.org](https://discord.chatplex.org) (**Download, Support, Testing, Early releases** and cool new mods coming soon)  
+**Patreon** [https://donate.chatplex.org](https://donate.chatplex.org) **if you want to support this project development!**
 
 **[READ THE PATCH NOTES ! 🥖](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Patchnotes)**
 
@@ -13,7 +13,7 @@ BeatSaber compatibility : 1.25.0 to 1.29.1 AND 1.31.0
 *   If you enable the Chat module, it will open a page in your browser for configuration.
 *   To use the Multiplayer+ module, go to BeatSaberPlus -> Multiplayer+ and set it up. Use the **Multiplayer+** button on the left panel instead of the **Online** button.  
 
-# **1 - How to Install**
+# **How to Install**
 
 Before install the BeatSaberPlus mod, you must have the cores and libs dependencies listed at the bottom of this part. You can install dependencies with [ModAssistant](https://github.com/Assistant/ModAssistant/releases)
 
@@ -48,7 +48,19 @@ To setup the Twitch chat, go to [Basic Setup](https://github.com/hardcpp/BeatSab
 **Dependencies**  
 	 - SongCore [https://github.com/Kylemc1413/SongCore](https://github.com/Kylemc1413/SongCore)  
 
-**Licenses**
+# **2 - Modules documentation**
+* [Chat](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat)
+* [Chat Emote Rain](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Emote-Rain)
+* [Chat Request](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Request)
+* [Chat Integrations](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Integrations)
+* [Game Tweaker](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Game-Tweaker)
+* [Multiplayer+](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Multiplayer-Plus)
+* [Menu Music](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Menu-Music)
+* [Note Tweaker](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Note-Tweaker)
+* [Song Chart Visualizer](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Chart-Visualizer)
+* [Song Overlay](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Overlay)
+
+# **Licenses**
 
 <details><summary>BSML</summary>
 <p>
@@ -201,61 +213,5 @@ SOFTWARE.
 </p>
 </details>
 
-# **2 - Modules links**
-
-## **Chat**
-See all events in the Twitch Chat like channel points, bits and more !  
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat)
-
-## **Chat Emote Rain**
-Create an emote rain in your game and customize it
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Emote-Rain)
-
-## **Chat Request**
-The Chat Request module enables viewers to request maps to the streamer in their Twitch chat. When a request is carried out, it is added to the request queue. The streamer only has to open the waiting queue and click on the song to download it and play the map.
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Request)
-
-<!--
-Si je ne dis pas de bêtises, c'est à retirer
-> ### **Chat Request - OBS Integration**
-> [English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Request#6---obs-integration)
-> [Français](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-Chat-Request#6---int%C3%A9gration-obs)
--->
-
-## **Chat Integrations**
-This plugin contain most events and actions for streamers. Viewers can do some interacts with you in chat and doing actions ingame
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Chat-Integrations)
-
-## **Game Tweaker**
-This module allow you to customize your game experience, customize and remove some base game features
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Game-Tweaker)
-
-## **Multiplayer Plus**
-Player with your friends with this module ! It's under developpement but you can play now
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Multiplayer-Plus)
-
-## **Menu Music**
-This module enables you to replace ambient noise with music from your custom songs or CustomMenuSongs folder.
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Menu-Music)
-
-## **Note Tweaker**
-This module enables you to do changes about any parts of notes(arrow, dots, bombs,...)
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Note-Tweaker)
-
-## **Song Chart Visualizer**
-This module make a little graph for you to see the map difficulty in time when you playing songs  
-
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Chart-Visualizer)
-
-## **Song Overlay**
-[English](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-Song-Overlay)
-
 # **For other questions, see the FAQ [Here](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BEN%5D-FAQ)**
+
