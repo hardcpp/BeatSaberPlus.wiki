@@ -1,5 +1,5 @@
 [Return to the Wiki home](https://github.com/hardcpp/BeatSaberPlus/wiki)
-# **FAQ | [French version](https://github.com/hardcpp/BeatSaberPlus/wiki/%5BFR%5D-FAQ)**  
+# **FAQ**  
 ### FAQ of the BeatSaber+ mod !  
 #### BeatSaberPlus
 

@@ -1,6 +1,0 @@
-1. [Interface](#1---interface)
-2. [Options générales](#2---options-générales)
-3. [Options Filtres](#3---options-filtres)
-4. [Commandes chat](#4---commandes-chat)
-5. [Fichier de base de données](#5---fichier-de-base-de-données)
-6. [Intégration OBS](#5---intégration-obs)
